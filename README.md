@@ -1,4 +1,4 @@
-# Instagram Video Downloader Bulk Lambda
+# Instagram Video Downloader Bulk AWS Lambda
 
 A high-performance AWS Lambda function that downloads Instagram videos in parallel batches. This project uses AWS Lambda, SQS, S3, and Supabase to efficiently process and store Instagram videos.
 
