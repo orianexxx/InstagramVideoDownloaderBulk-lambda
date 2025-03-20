@@ -15,7 +15,7 @@ logging.basicConfig(
     format='%(asctime)s - %(levelname)s - %(message)s',
     handlers=[
         logging.StreamHandler(),
-        logging.FileHandler('sqs_batch_processor.log')
+        logging.FileHandler('logs/sqs_batch_processor.log')
     ]
 )
 logger = logging.getLogger(__name__)

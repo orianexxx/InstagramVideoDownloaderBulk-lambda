@@ -95,13 +95,13 @@ fi
 
 # Push with timeout and plain progress output
 echo -e "${YELLOW}Pushing image to ECR (this may take a few minutes)...${NC}"
-if ! timeout 3000 docker push "${ECR_REPO}:latest" 2>&1 | tee /tmp/docker_push.log; then
+if ! timeout 3000 docker push "${ECR_REPO}:latest" 2>&1 | tee /logs/docker_push.log; then
     if [ $? -eq 124 ]; then
         echo "Error: Docker push timed out after 50 minutes"
     else
         echo "Error: Failed to push image to ECR"
         echo "Last 10 lines of push log:"
-        tail -n 10 /tmp/docker_push.log
+        tail -n 10 /logs/docker_push.log
     fi
     exit 1
 fi
