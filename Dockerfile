@@ -1,13 +1,16 @@
-FROM public.ecr.aws/lambda/python:3.11
+# Official AWS Lambda Python 3.10 base image
+FROM public.ecr.aws/lambda/python:3.10
 
-# Copy requirements.txt
-COPY requirements.txt ${LAMBDA_TASK_ROOT}
+# Set working directory to /var/task (default for Lambda)
+WORKDIR /var/task
 
-# Install the specified packages
-RUN pip install -r requirements.txt
+# Copy only the required files into the image
+COPY lambda_function.py ./
+COPY .env ./
+COPY requirements.txt ./
 
-# Copy function code
-COPY lambda_function.py ${LAMBDA_TASK_ROOT}
+# Install Python dependencies
+RUN pip install --no-cache-dir -r requirements.txt
 
-# Set the CMD to your handler
-CMD [ "lambda_function.lambda_handler" ] 
+# Specify the Lambda handler (module.function)
+CMD ["lambda_function.lambda_handler"]

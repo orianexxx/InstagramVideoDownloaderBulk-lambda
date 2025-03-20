@@ -125,11 +125,11 @@ def download_video_directly(video_url: str, shortcode: str) -> Optional[str]:
         put_metric('DownloadError', 1)
         return None
 
-def upload_to_s3(local_path: str, shortcode: str) -> Optional[str]:
+def upload_to_s3(local_path: str, shortcode: str, platform: str) -> Optional[str]:
     """
     Uploads the downloaded video to S3 and returns the S3 URL.
     """
-    s3_key = f"instagram/{shortcode}.mp4"
+    s3_key = f"{platform}/{shortcode}.mp4"
     start_time = time.time()
     try:
         file_size = os.path.getsize(local_path)
@@ -167,7 +167,7 @@ def update_supabase_after_upload(shortcode: str) -> bool:
     Returns True if successful, False otherwise.
     """
     try:
-        supabase.table("watched_content").update({"is_fetched": True}).eq("code", shortcode).execute()
+        supabase.table("insta_content").update({"is_fetched": True}).eq("code", shortcode).execute()
         logger.info(f"Updated Supabase: is_fetched set to True for shortcode {shortcode}")
         put_metric('SupabaseUpdateSuccess', 1)
         return True
@@ -180,40 +180,48 @@ def validate_input(body: Dict[str, Any]) -> bool:
     """
     Validates the input message body.
     """
-    required_fields = ["shortcodes"]
+    required_fields = ["items"]
     if not all(field in body for field in required_fields):
         logger.error(f"Missing required fields in message body: {required_fields}")
         put_metric('InvalidInput', 1)
         return False
-    if not isinstance(body.get("shortcodes"), list):
-        logger.error("shortcodes must be a list")
+    if not isinstance(body.get("items"), list):
+        logger.error("items must be a list")
         put_metric('InvalidInput', 1)
         return False
-    if not body["shortcodes"]:
-        logger.error("shortcodes list cannot be empty")
+    if not body["items"]:
+        logger.error("items list cannot be empty")
         put_metric('InvalidInput', 1)
         return False
+    
+    # Validate each item in the list
+    for item in body["items"]:
+        if not all(k in item for k in ["platform", "code", "video_url"]):
+            logger.error(f"Invalid item format: {item}")
+            put_metric('InvalidInput', 1)
+            return False
+    
     if not isinstance(body.get("resolution", 720), int):
         logger.error("Resolution must be an integer")
         put_metric('InvalidInput', 1)
         return False
     return True
 
-def process_video(shortcode: str, resolution: int) -> Dict[str, Any]:
+def process_video(item: Dict[str, str], resolution: int) -> Dict[str, Any]:
     """
-    Fetches the video URL, downloads it, uploads to S3, and updates Supabase.
+    Downloads video, uploads to S3, and updates Supabase.
     """
     start_time = time.time()
+    shortcode = item["code"]
+    platform = item["platform"]
+    video_url = item["video_url"]
+    
     try:
-        video_url = get_video_url_from_supabase(shortcode, resolution)
-        if not video_url:
-            return {"shortcode": shortcode, "error": "Video URL not found in Supabase."}
-
         local_path = download_video_directly(video_url, shortcode)
         if not local_path:
             return {"shortcode": shortcode, "error": "Failed to download video."}
 
-        s3_url = upload_to_s3(local_path, shortcode)
+        s3_url = upload_to_s3(local_path, shortcode, platform)
         if not s3_url:
             return {"shortcode": shortcode, "error": "Failed to upload video to S3."}
 
@@ -236,7 +244,7 @@ def process_video(shortcode: str, resolution: int) -> Dict[str, Any]:
 
 def process_single_message(message: Dict[str, Any]) -> Dict[str, Any]:
     """
-    Processes one SQS record containing multiple shortcodes.
+    Processes one SQS record containing multiple items.
     """
     try:
         if "body" not in message:
@@ -245,29 +253,29 @@ def process_single_message(message: Dict[str, Any]) -> Dict[str, Any]:
         if not validate_input(body):
             return {"status": "error", "result": {"error": "Invalid input data"}}
         
-        shortcodes = body["shortcodes"]
+        items = body["items"]
         resolution = body.get("resolution", 720)
         
-        logger.info(f"Processing {len(shortcodes)} videos at {resolution}p")
+        logger.info(f"Processing {len(items)} videos at {resolution}p")
         
         # Process videos in parallel using ThreadPoolExecutor
-        max_workers = min(10, len(shortcodes))  # Limit concurrent downloads to 10
+        max_workers = min(20, len(items))  # Increased max workers for better scalability
         results = []
         
         with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
-            future_to_shortcode = {
-                executor.submit(process_video, shortcode, resolution): shortcode 
-                for shortcode in shortcodes
+            future_to_item = {
+                executor.submit(process_video, item, resolution): item 
+                for item in items
             }
             
-            for future in concurrent.futures.as_completed(future_to_shortcode):
-                shortcode = future_to_shortcode[future]
+            for future in concurrent.futures.as_completed(future_to_item):
+                item = future_to_item[future]
                 try:
                     result = future.result()
                     results.append(result)
                 except Exception as e:
-                    logger.error(f"Error processing video {shortcode}: {str(e)}")
-                    results.append({"shortcode": shortcode, "error": str(e)})
+                    logger.error(f"Error processing video {item['code']}: {str(e)}")
+                    results.append({"shortcode": item['code'], "error": str(e)})
         
         # Count successes and failures
         successes = [r for r in results if "error" not in r]
@@ -280,7 +288,7 @@ def process_single_message(message: Dict[str, Any]) -> Dict[str, Any]:
         return {
             "status": "success",
             "result": {
-                "total": len(shortcodes),
+                "total": len(items),
                 "successful": len(successes),
                 "failed": len(failures),
                 "results": results
@@ -294,7 +302,7 @@ def process_single_message(message: Dict[str, Any]) -> Dict[str, Any]:
 def lambda_handler(event: Dict[str, Any], context: Any) -> Any:
     """
     AWS Lambda handler function.
-    Processes multiple SQS records, each containing multiple shortcodes.
+    Processes multiple SQS records, each containing multiple items.
     """
     try:
         logger.info(f"Received event: {json.dumps(event)}")
