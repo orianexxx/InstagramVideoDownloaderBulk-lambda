@@ -93,7 +93,6 @@ if ! docker image inspect "${ECR_REPO}:latest" >/dev/null 2>&1; then
     exit 1
 fi
 
-
 # Push with timeout and plain progress output
 echo -e "${YELLOW}Pushing image to ECR (this may take a few minutes)...${NC}"
 if ! timeout 3000 docker push "${ECR_REPO}:latest" 2>&1 | tee /logs/docker_push.log; then
