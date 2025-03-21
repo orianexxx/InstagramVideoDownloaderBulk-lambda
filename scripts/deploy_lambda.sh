@@ -93,6 +93,7 @@ if ! docker image inspect "${ECR_REPO}:latest" >/dev/null 2>&1; then
     exit 1
 fi
 
+
 # Push with timeout and plain progress output
 echo -e "${YELLOW}Pushing image to ECR (this may take a few minutes)...${NC}"
 if ! timeout 3000 docker push "${ECR_REPO}:latest" 2>&1 | tee /logs/docker_push.log; then
@@ -102,8 +103,8 @@ if ! timeout 3000 docker push "${ECR_REPO}:latest" 2>&1 | tee /logs/docker_push.
         echo "Error: Failed to push image to ECR"
         echo "Last 10 lines of push log:"
         tail -n 10 /logs/docker_push.log
+        docker push "${ECR_REPO}:latest"
     fi
-    exit 1
 fi
 
 # Create Lambda function if it doesn't exist

@@ -28,7 +28,8 @@ SUPABASE_KEY = os.getenv('SUPABASE_KEY')
 SQS_QUEUE_URL = os.getenv('SQS_QUEUE_URL', "https://sqs.us-east-1.amazonaws.com/509399609859/InstagramVideoDownloaderBulkQueue")
 
 # Batch Processing Configuration
-BATCH_SIZE = 1000 # Increased batch size for better throughput
+BATCH_SIZE = 1000  # Number of items to fetch from Supabase
+CHUNK_SIZE = 100   # Number of items per SQS message (to stay under 256KB limit)
 MAX_RETRIES = 5
 DELAY_BETWEEN_BATCHES = 1  # Reduced delay for faster processing
 MAX_CONCURRENT_BATCHES = 1000000  # Maximum number of batches to process concurrently
@@ -51,6 +52,12 @@ class BatchProcessor:
             'start_time': None,
             'end_time': None
         }
+
+    def split_into_chunks(self, items: List[Dict[str, str]], chunk_size: int) -> List[List[Dict[str, str]]]:
+        """
+        Splits a list of items into smaller chunks.
+        """
+        return [items[i:i + chunk_size] for i in range(0, len(items), chunk_size)]
 
     def fetch_shortcodes_batch(self, offset: int) -> List[Dict[str, str]]:
         """
@@ -85,41 +92,61 @@ class BatchProcessor:
     def send_batch_to_sqs(self, items: List[Dict[str, str]], batch_number: int) -> bool:
         """
         Sends a batch of items to SQS with improved error handling and monitoring.
+        Splits large batches into smaller chunks to stay under SQS message size limit.
         """
         if not items:
             return False
 
-        message_body = {
-            "items": items,
-            "resolution": 720,
-            "batch_number": batch_number,
-            "timestamp": datetime.utcnow().isoformat()
-        }
+        # Split items into chunks
+        chunks = self.split_into_chunks(items, CHUNK_SIZE)
+        total_success = True
+        
+        for chunk_index, chunk in enumerate(chunks, 1):
+            message_body = {
+                "items": chunk,
+                "resolution": 720,
+                "batch_number": batch_number,
+                "chunk_number": chunk_index,
+                "total_chunks": len(chunks),
+                "timestamp": datetime.utcnow().isoformat()
+            }
 
-        try:
-            response = sqs_client.send_message(
-                QueueUrl=SQS_QUEUE_URL,
-                MessageBody=json.dumps(message_body)
-            )
-            
-            self.total_sent += len(items)
-            self.processing_stats['successful_batches'] += 1
-            self.processing_stats['total_messages'] += len(items)
-            
-            logger.info(f"✅ Batch {batch_number}: Sent {len(items)} items to SQS. MessageId: {response['MessageId']}")
-            return True
-            
-        except ClientError as e:
-            error_code = e.response['Error']['Code']
-            logger.error(f"❌ SQS Error (Batch {batch_number}): {error_code} - {str(e)}")
-            self.failed_batches += 1
-            self.processing_stats['failed_batches'] += 1
-            return False
-        except Exception as e:
-            logger.error(f"❌ Unexpected error sending batch {batch_number}: {str(e)}")
-            self.failed_batches += 1
-            self.processing_stats['failed_batches'] += 1
-            return False
+            try:
+                # Check message size before sending
+                message_size = len(json.dumps(message_body))
+                if message_size > 262144:  # 256KB limit
+                    logger.error(f"Message size ({message_size} bytes) exceeds SQS limit of 256KB")
+                    total_success = False
+                    continue
+
+                response = sqs_client.send_message(
+                    QueueUrl=SQS_QUEUE_URL,
+                    MessageBody=json.dumps(message_body)
+                )
+                
+                self.total_sent += len(chunk)
+                self.processing_stats['successful_batches'] += 1
+                self.processing_stats['total_messages'] += len(chunk)
+                
+                logger.info(f"✅ Batch {batch_number}, Chunk {chunk_index}/{len(chunks)}: Sent {len(chunk)} items to SQS. MessageId: {response['MessageId']}")
+                
+            except ClientError as e:
+                error_code = e.response['Error']['Code']
+                logger.error(f"❌ SQS Error (Batch {batch_number}, Chunk {chunk_index}/{len(chunks)}): {error_code} - {str(e)}")
+                self.failed_batches += 1
+                self.processing_stats['failed_batches'] += 1
+                total_success = False
+            except Exception as e:
+                logger.error(f"❌ Unexpected error sending batch {batch_number}, chunk {chunk_index}/{len(chunks)}: {str(e)}")
+                self.failed_batches += 1
+                self.processing_stats['failed_batches'] += 1
+                total_success = False
+
+            # Small delay between chunks to prevent overwhelming SQS
+            if chunk_index < len(chunks):
+                time.sleep(0.1)
+
+        return total_success
 
     def print_progress(self):
         """Prints current processing statistics."""
@@ -127,9 +154,9 @@ class BatchProcessor:
         rate = self.total_sent / elapsed_time if elapsed_time > 0 else 0
         
         logger.info("\n=== Processing Statistics ===")
-        logger.info(f"Total shortcodes sent: {self.total_sent}")
+        logger.info(f"Total items sent: {self.total_sent}")
         logger.info(f"Failed batches: {self.failed_batches}")
-        logger.info(f"Processing rate: {rate:.2f} shortcodes/second")
+        logger.info(f"Processing rate: {rate:.2f} items/second")
         logger.info(f"Elapsed time: {elapsed_time:.2f} seconds")
         logger.info(f"Current offset: {self.last_offset}")
         logger.info("===========================\n")

@@ -5,7 +5,7 @@ import logging
 import requests
 import time
 import concurrent.futures
-from typing import Dict, Any, Optional
+from typing import Dict, Any, Optional, List
 from supabase import create_client, Client
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
@@ -54,36 +54,12 @@ def put_metric(name: str, value: float, unit: str = 'Count') -> None:
                     'MetricName': name,
                     'Value': value,
                     'Unit': unit,
-                    'Timestamp': time.time()
+                    'Timestamp': time.time()  # Alternatively, use datetime.datetime.utcnow()
                 }
             ]
         )
     except Exception as e:
         logger.error(f"Failed to put metric {name}: {str(e)}")
-
-def get_video_url_from_supabase(shortcode: str, resolution: int) -> Optional[str]:
-    """
-    Fetch the video URL from Supabase using the shortcode.
-    If multiple resolutions are available, select the requested resolution.
-    """
-    try:
-        response = supabase.table("watched_content").select("video_url").eq("code", shortcode).single().execute()
-        if not response.data or "video_url" not in response.data:
-            logger.error(f"Video URL not found in Supabase for shortcode: {shortcode}")
-            put_metric('SupabaseVideoNotFound', 1)
-            return None
-
-        video_url = response.data["video_url"]
-        if "{resolution}" in video_url:
-            video_url = video_url.replace("{resolution}", str(resolution))
-
-        put_metric('SupabaseVideoFound', 1)
-        return video_url
-
-    except Exception as e:
-        logger.error(f"Failed to fetch video URL from Supabase: {str(e)}")
-        put_metric('SupabaseError', 1)
-        return None
 
 def download_video_directly(video_url: str, shortcode: str) -> Optional[str]:
     """
@@ -92,11 +68,23 @@ def download_video_directly(video_url: str, shortcode: str) -> Optional[str]:
     """
     local_path = f"/tmp/{shortcode}.mp4"
     start_time = time.time()
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/98.0.4758.102 Safari/537.36"
+        ),
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Referer": "https://www.instagram.com/reel/" + shortcode,
+        "Origin": "https://www.instagram.com",
+    }
+    
     try:
         logger.info(f"Starting download from {video_url}")
-        response = session.get(video_url, stream=True, timeout=DOWNLOAD_TIMEOUT)
+        response = session.get(video_url, stream=True, timeout=DOWNLOAD_TIMEOUT, headers=headers)
         response.raise_for_status()
-
+        
         total_size = int(response.headers.get('content-length', 0))
         block_size = CHUNK_SIZE
         downloaded = 0
@@ -109,7 +97,7 @@ def download_video_directly(video_url: str, shortcode: str) -> Optional[str]:
                     if total_size:
                         progress = (downloaded / total_size) * 100
                         logger.info(f"Download progress for {shortcode}: {progress:.2f}%")
-
+        
         download_time = time.time() - start_time
         logger.info(f"Video {shortcode} downloaded successfully in {download_time:.2f} seconds")
         put_metric('DownloadTime', download_time, 'Seconds')
@@ -124,6 +112,7 @@ def download_video_directly(video_url: str, shortcode: str) -> Optional[str]:
         logger.error(f"Error downloading video: {str(e)}")
         put_metric('DownloadError', 1)
         return None
+
 
 def upload_to_s3(local_path: str, shortcode: str, platform: str) -> Optional[str]:
     """
@@ -161,19 +150,21 @@ def upload_to_s3(local_path: str, shortcode: str, platform: str) -> Optional[str
         put_metric('S3UploadError', 1)
         return None
 
-def update_supabase_after_upload(shortcode: str) -> bool:
+def batch_update_supabase(codes: List[str]) -> bool:
     """
-    Updates Supabase to mark the video as fetched.
-    Returns True if successful, False otherwise.
+    Batch update Supabase to mark videos as fetched for the provided list of shortcodes.
     """
     try:
-        supabase.table("insta_content").update({"is_fetched": True}).eq("code", shortcode).execute()
-        logger.info(f"Updated Supabase: is_fetched set to True for shortcode {shortcode}")
-        put_metric('SupabaseUpdateSuccess', 1)
+        response = supabase.table("insta_content") \
+            .update({"is_fetched": True}) \
+            .in_("code", codes) \
+            .execute()
+        logger.info(f"Batch updated Supabase for {len(codes)} items.")
+        put_metric('SupabaseBatchUpdateSuccess', 1)
         return True
     except Exception as e:
-        logger.error(f"Failed to update Supabase: {str(e)}")
-        put_metric('SupabaseUpdateError', 1)
+        logger.error(f"Batch update Supabase failed: {str(e)}")
+        put_metric('SupabaseBatchUpdateError', 1)
         return False
 
 def validate_input(body: Dict[str, Any]) -> bool:
@@ -209,7 +200,8 @@ def validate_input(body: Dict[str, Any]) -> bool:
 
 def process_video(item: Dict[str, str], resolution: int) -> Dict[str, Any]:
     """
-    Downloads video, uploads to S3, and updates Supabase.
+    Downloads video, uploads to S3, and returns the result.
+    The result contains the shortcode, s3_url if successful, and a flag for updating.
     """
     start_time = time.time()
     shortcode = item["code"]
@@ -225,9 +217,6 @@ def process_video(item: Dict[str, str], resolution: int) -> Dict[str, Any]:
         if not s3_url:
             return {"shortcode": shortcode, "error": "Failed to upload video to S3."}
 
-        if not update_supabase_after_upload(shortcode):
-            logger.warning(f"Failed to update Supabase status for {shortcode}")
-
         try:
             os.remove(local_path)
         except Exception as e:
@@ -235,7 +224,8 @@ def process_video(item: Dict[str, str], resolution: int) -> Dict[str, Any]:
 
         total_time = time.time() - start_time
         put_metric('TotalProcessingTime', total_time, 'Seconds')
-        return {"shortcode": shortcode, "s3_url": s3_url}
+        # Mark for update in batch since download and upload succeeded.
+        return {"shortcode": shortcode, "s3_url": s3_url, "update": True}
 
     except Exception as e:
         logger.error(f"Error processing video {shortcode}: {str(e)}")
@@ -259,7 +249,7 @@ def process_single_message(message: Dict[str, Any]) -> Dict[str, Any]:
         logger.info(f"Processing {len(items)} videos at {resolution}p")
         
         # Process videos in parallel using ThreadPoolExecutor
-        max_workers = min(20, len(items))  # Increased max workers for better scalability
+        max_workers = min(20, len(items))
         results = []
         
         with concurrent.futures.ThreadPoolExecutor(max_workers=max_workers) as executor:
@@ -276,6 +266,11 @@ def process_single_message(message: Dict[str, Any]) -> Dict[str, Any]:
                 except Exception as e:
                     logger.error(f"Error processing video {item['code']}: {str(e)}")
                     results.append({"shortcode": item['code'], "error": str(e)})
+        
+        # Collect shortcodes of successfully processed videos that need to be updated
+        successful_codes = [r["shortcode"] for r in results if r.get("update")]
+        if successful_codes:
+            batch_update_supabase(successful_codes)
         
         # Count successes and failures
         successes = [r for r in results if "error" not in r]
