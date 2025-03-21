@@ -13,7 +13,7 @@ A high-performance AWS Lambda function that downloads Instagram videos in parall
 
 ## Prerequisites
 
-- Python 3.11+
+- Python 3.10+
 - AWS Account with appropriate permissions
 - Supabase account and database
 - Docker (for local testing)
