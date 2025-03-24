@@ -50148,3 +50148,1017 @@ Processing interrupted by user. Current progress saved.
 2025-03-21 09:45:13,501 - INFO - ===========================
 
 2025-03-21 09:45:13,501 - INFO - Processing completed.
+2025-03-21 09:53:02,935 - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-03-21 09:53:03,348 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=0&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:03,439 - INFO - Fetched 1000 items starting at offset 0
+2025-03-21 09:53:04,193 - INFO - ✅ Batch 1, Chunk 1/10: Sent 100 items to SQS. MessageId: 9ae7f4e5-4ec6-44cf-bb5e-8439ca2722be
+2025-03-21 09:53:04,502 - INFO - ✅ Batch 1, Chunk 2/10: Sent 100 items to SQS. MessageId: ccecd7a5-be42-4f18-9328-1b3e7c18a0f9
+2025-03-21 09:53:04,718 - INFO - ✅ Batch 1, Chunk 3/10: Sent 100 items to SQS. MessageId: 11b8c8d6-07f5-49d5-8c74-9df5cc473374
+2025-03-21 09:53:04,936 - INFO - ✅ Batch 1, Chunk 4/10: Sent 100 items to SQS. MessageId: c4f48c5c-29fa-4259-bda3-9ff3a59bc16e
+2025-03-21 09:53:05,155 - INFO - ✅ Batch 1, Chunk 5/10: Sent 100 items to SQS. MessageId: 1f06e83f-4a75-4fbb-9bcc-66eace7bfd2a
+2025-03-21 09:53:05,370 - INFO - ✅ Batch 1, Chunk 6/10: Sent 100 items to SQS. MessageId: 25d05f21-3204-47db-99e0-a0ede1eb2cee
+2025-03-21 09:53:05,587 - INFO - ✅ Batch 1, Chunk 7/10: Sent 100 items to SQS. MessageId: 73cf8525-13ad-4237-8354-ec0ce07c3e79
+2025-03-21 09:53:05,813 - INFO - ✅ Batch 1, Chunk 8/10: Sent 100 items to SQS. MessageId: 0978c5b0-9516-4585-8be1-d0cc4a4252a3
+2025-03-21 09:53:06,030 - INFO - ✅ Batch 1, Chunk 9/10: Sent 100 items to SQS. MessageId: 1fabb4c6-2720-4a3c-898a-8e45ae61e1d3
+2025-03-21 09:53:06,249 - INFO - ✅ Batch 1, Chunk 10/10: Sent 100 items to SQS. MessageId: 190e360f-28fc-4329-a0ba-87a1052ab5f2
+2025-03-21 09:53:06,249 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:06,249 - INFO - Total items sent: 1000
+2025-03-21 09:53:06,249 - INFO - Failed batches: 0
+2025-03-21 09:53:06,249 - INFO - Processing rate: 305.55 items/second
+2025-03-21 09:53:06,249 - INFO - Elapsed time: 3.27 seconds
+2025-03-21 09:53:06,249 - INFO - Current offset: 1000
+2025-03-21 09:53:06,249 - INFO - ===========================
+
+2025-03-21 09:53:07,394 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=1000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:07,442 - INFO - Fetched 1000 items starting at offset 1000
+2025-03-21 09:53:07,834 - INFO - ✅ Batch 2, Chunk 1/10: Sent 100 items to SQS. MessageId: a7059992-4096-4adc-ac2d-b66889e9f17d
+2025-03-21 09:53:08,053 - INFO - ✅ Batch 2, Chunk 2/10: Sent 100 items to SQS. MessageId: cc94a395-ef72-47f4-a58f-643731f59a96
+2025-03-21 09:53:08,275 - INFO - ✅ Batch 2, Chunk 3/10: Sent 100 items to SQS. MessageId: 58f7907c-3ab3-473f-8965-1a0e4545b5de
+2025-03-21 09:53:08,495 - INFO - ✅ Batch 2, Chunk 4/10: Sent 100 items to SQS. MessageId: 6101ee0f-c64d-4bbe-9389-8e24b243375a
+2025-03-21 09:53:08,714 - INFO - ✅ Batch 2, Chunk 5/10: Sent 100 items to SQS. MessageId: a2a71384-8bbe-4a6b-9d92-847d572921de
+2025-03-21 09:53:08,930 - INFO - ✅ Batch 2, Chunk 6/10: Sent 100 items to SQS. MessageId: 77a2e56f-0750-420e-8bf0-1dffa94431fb
+2025-03-21 09:53:09,148 - INFO - ✅ Batch 2, Chunk 7/10: Sent 100 items to SQS. MessageId: dc6736b1-1328-4c1b-99f6-851aa0228a46
+2025-03-21 09:53:09,364 - INFO - ✅ Batch 2, Chunk 8/10: Sent 100 items to SQS. MessageId: 67f5f466-9160-4ed0-9a30-634482636bb4
+2025-03-21 09:53:09,582 - INFO - ✅ Batch 2, Chunk 9/10: Sent 100 items to SQS. MessageId: 69547063-a3ae-49e5-add1-a9be973b24a3
+2025-03-21 09:53:09,802 - INFO - ✅ Batch 2, Chunk 10/10: Sent 100 items to SQS. MessageId: d200ba19-0de3-402f-a390-02fea80a09f3
+2025-03-21 09:53:09,802 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:09,802 - INFO - Total items sent: 2000
+2025-03-21 09:53:09,802 - INFO - Failed batches: 0
+2025-03-21 09:53:09,802 - INFO - Processing rate: 293.02 items/second
+2025-03-21 09:53:09,802 - INFO - Elapsed time: 6.83 seconds
+2025-03-21 09:53:09,802 - INFO - Current offset: 2000
+2025-03-21 09:53:09,802 - INFO - ===========================
+
+2025-03-21 09:53:10,945 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=2000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:10,988 - INFO - Fetched 1000 items starting at offset 2000
+2025-03-21 09:53:11,381 - INFO - ✅ Batch 3, Chunk 1/10: Sent 100 items to SQS. MessageId: b94b596f-a72d-4f8c-9728-fd7ce4236408
+2025-03-21 09:53:11,597 - INFO - ✅ Batch 3, Chunk 2/10: Sent 100 items to SQS. MessageId: 81fda657-6b30-4ec3-ba34-6858423011c4
+2025-03-21 09:53:11,814 - INFO - ✅ Batch 3, Chunk 3/10: Sent 100 items to SQS. MessageId: ffaa7a32-24e9-4def-a403-ea041526c1b5
+2025-03-21 09:53:12,029 - INFO - ✅ Batch 3, Chunk 4/10: Sent 100 items to SQS. MessageId: 43002194-5675-4074-abe1-19c08a4dafb0
+2025-03-21 09:53:12,247 - INFO - ✅ Batch 3, Chunk 5/10: Sent 100 items to SQS. MessageId: 092319d1-bc65-497b-96d1-7d0504c7f5bf
+2025-03-21 09:53:12,465 - INFO - ✅ Batch 3, Chunk 6/10: Sent 100 items to SQS. MessageId: d6ac0204-933c-4baa-b2f3-eb9534c79209
+2025-03-21 09:53:12,683 - INFO - ✅ Batch 3, Chunk 7/10: Sent 100 items to SQS. MessageId: e8dcf390-ce3a-40f5-8d3b-9e2d99967b37
+2025-03-21 09:53:12,898 - INFO - ✅ Batch 3, Chunk 8/10: Sent 100 items to SQS. MessageId: 21360f3f-f003-45f3-9ca7-c0d9fa282036
+2025-03-21 09:53:13,113 - INFO - ✅ Batch 3, Chunk 9/10: Sent 100 items to SQS. MessageId: 8c5338c7-ee2e-4054-a823-cb4b02c922dd
+2025-03-21 09:53:13,329 - INFO - ✅ Batch 3, Chunk 10/10: Sent 100 items to SQS. MessageId: 0e666654-9320-4ff4-a99f-8749c4d65215
+2025-03-21 09:53:13,330 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:13,330 - INFO - Total items sent: 3000
+2025-03-21 09:53:13,330 - INFO - Failed batches: 0
+2025-03-21 09:53:13,330 - INFO - Processing rate: 289.76 items/second
+2025-03-21 09:53:13,330 - INFO - Elapsed time: 10.35 seconds
+2025-03-21 09:53:13,330 - INFO - Current offset: 3000
+2025-03-21 09:53:13,330 - INFO - ===========================
+
+2025-03-21 09:53:14,554 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=3000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:14,575 - INFO - Fetched 1000 items starting at offset 3000
+2025-03-21 09:53:14,967 - INFO - ✅ Batch 4, Chunk 1/10: Sent 100 items to SQS. MessageId: f8b3c5d4-6d84-46db-9ed9-b8678f40a672
+2025-03-21 09:53:15,187 - INFO - ✅ Batch 4, Chunk 2/10: Sent 100 items to SQS. MessageId: 9b40b725-9f34-4075-b36a-ffcb55f05599
+2025-03-21 09:53:15,408 - INFO - ✅ Batch 4, Chunk 3/10: Sent 100 items to SQS. MessageId: 3820ccba-c954-484c-bad2-40e772585b93
+2025-03-21 09:53:15,630 - INFO - ✅ Batch 4, Chunk 4/10: Sent 100 items to SQS. MessageId: 0c4c3640-d3a9-4799-9d9f-9ae736bb73a4
+2025-03-21 09:53:15,847 - INFO - ✅ Batch 4, Chunk 5/10: Sent 100 items to SQS. MessageId: a3ab4573-0526-4c50-914a-c738bc08ab7e
+2025-03-21 09:53:16,066 - INFO - ✅ Batch 4, Chunk 6/10: Sent 100 items to SQS. MessageId: d515f297-55c9-479f-9cf7-ee0b955311b4
+2025-03-21 09:53:16,288 - INFO - ✅ Batch 4, Chunk 7/10: Sent 100 items to SQS. MessageId: 2b215634-ee29-4dd4-8363-dfc49d92fbe1
+2025-03-21 09:53:16,507 - INFO - ✅ Batch 4, Chunk 8/10: Sent 100 items to SQS. MessageId: f66473ad-1d3f-4979-ba3c-9d64949cd188
+2025-03-21 09:53:16,722 - INFO - ✅ Batch 4, Chunk 9/10: Sent 100 items to SQS. MessageId: 87b068a6-31b2-4528-a51c-3f080e3fc079
+2025-03-21 09:53:16,938 - INFO - ✅ Batch 4, Chunk 10/10: Sent 100 items to SQS. MessageId: 9eab9f9b-ccbc-40e1-9e89-2c84cce2d71c
+2025-03-21 09:53:16,938 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:16,938 - INFO - Total items sent: 4000
+2025-03-21 09:53:16,938 - INFO - Failed batches: 0
+2025-03-21 09:53:16,938 - INFO - Processing rate: 286.50 items/second
+2025-03-21 09:53:16,938 - INFO - Elapsed time: 13.96 seconds
+2025-03-21 09:53:16,938 - INFO - Current offset: 4000
+2025-03-21 09:53:16,938 - INFO - ===========================
+
+2025-03-21 09:53:18,138 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=4000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:18,159 - INFO - Fetched 1000 items starting at offset 4000
+2025-03-21 09:53:18,613 - INFO - ✅ Batch 5, Chunk 1/10: Sent 100 items to SQS. MessageId: 2a37b38f-dfe6-4549-8bb6-586edc37447a
+2025-03-21 09:53:18,834 - INFO - ✅ Batch 5, Chunk 2/10: Sent 100 items to SQS. MessageId: bc473533-199f-423d-b019-e2ab1f888b46
+2025-03-21 09:53:19,055 - INFO - ✅ Batch 5, Chunk 3/10: Sent 100 items to SQS. MessageId: 72c0bed9-5684-48fb-a938-f8ed98264965
+2025-03-21 09:53:19,273 - INFO - ✅ Batch 5, Chunk 4/10: Sent 100 items to SQS. MessageId: 18636741-c8fc-4613-919a-b1a09e103aa8
+2025-03-21 09:53:19,489 - INFO - ✅ Batch 5, Chunk 5/10: Sent 100 items to SQS. MessageId: 12b19b68-5588-4509-83b4-d455bae34898
+2025-03-21 09:53:19,705 - INFO - ✅ Batch 5, Chunk 6/10: Sent 100 items to SQS. MessageId: e5370c8b-7bd0-49e1-a81e-76407144fb48
+2025-03-21 09:53:19,924 - INFO - ✅ Batch 5, Chunk 7/10: Sent 100 items to SQS. MessageId: 8de40dee-19b8-4636-aa62-85bd0a14918f
+2025-03-21 09:53:20,140 - INFO - ✅ Batch 5, Chunk 8/10: Sent 100 items to SQS. MessageId: 2b87cc85-0995-4586-81a7-57d903010451
+2025-03-21 09:53:20,355 - INFO - ✅ Batch 5, Chunk 9/10: Sent 100 items to SQS. MessageId: f007fd7a-f3ed-4819-a773-a03ab81b009e
+2025-03-21 09:53:20,574 - INFO - ✅ Batch 5, Chunk 10/10: Sent 100 items to SQS. MessageId: a3865d6d-e2a7-4a2d-a133-51283fc52494
+2025-03-21 09:53:20,574 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:20,574 - INFO - Total items sent: 5000
+2025-03-21 09:53:20,574 - INFO - Failed batches: 0
+2025-03-21 09:53:20,574 - INFO - Processing rate: 284.13 items/second
+2025-03-21 09:53:20,574 - INFO - Elapsed time: 17.60 seconds
+2025-03-21 09:53:20,574 - INFO - Current offset: 5000
+2025-03-21 09:53:20,574 - INFO - ===========================
+
+2025-03-21 09:53:21,825 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=5000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:21,847 - INFO - Fetched 1000 items starting at offset 5000
+2025-03-21 09:53:22,241 - INFO - ✅ Batch 6, Chunk 1/10: Sent 100 items to SQS. MessageId: 04d87afd-242d-436b-96a2-081eb2efdff4
+2025-03-21 09:53:22,459 - INFO - ✅ Batch 6, Chunk 2/10: Sent 100 items to SQS. MessageId: 5051a9b9-aa31-4b65-9876-e2708842b996
+2025-03-21 09:53:22,675 - INFO - ✅ Batch 6, Chunk 3/10: Sent 100 items to SQS. MessageId: 9645bdbd-863c-4ad5-be7a-3e7b3185be86
+2025-03-21 09:53:22,894 - INFO - ✅ Batch 6, Chunk 4/10: Sent 100 items to SQS. MessageId: 6d296bc9-44b0-48f2-8ad8-0465eff5d5f2
+2025-03-21 09:53:23,109 - INFO - ✅ Batch 6, Chunk 5/10: Sent 100 items to SQS. MessageId: 46c872ac-1bc3-4509-b554-cc515a19eb11
+2025-03-21 09:53:23,324 - INFO - ✅ Batch 6, Chunk 6/10: Sent 100 items to SQS. MessageId: cee3709f-c58e-4726-901c-51d7049ec9bb
+2025-03-21 09:53:23,540 - INFO - ✅ Batch 6, Chunk 7/10: Sent 100 items to SQS. MessageId: 41656a62-b0ec-4648-bfc0-fb4b1ef1ed30
+2025-03-21 09:53:23,757 - INFO - ✅ Batch 6, Chunk 8/10: Sent 100 items to SQS. MessageId: 95cca6b8-5897-401b-a6fe-2e2f5dee5bed
+2025-03-21 09:53:23,976 - INFO - ✅ Batch 6, Chunk 9/10: Sent 100 items to SQS. MessageId: 632a8c06-a126-4dbb-bb28-e31b58334e83
+2025-03-21 09:53:24,193 - INFO - ✅ Batch 6, Chunk 10/10: Sent 100 items to SQS. MessageId: 7743233e-1b9b-4201-8a70-07722ffd0654
+2025-03-21 09:53:24,193 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:24,193 - INFO - Total items sent: 6000
+2025-03-21 09:53:24,193 - INFO - Failed batches: 0
+2025-03-21 09:53:24,193 - INFO - Processing rate: 282.80 items/second
+2025-03-21 09:53:24,193 - INFO - Elapsed time: 21.22 seconds
+2025-03-21 09:53:24,193 - INFO - Current offset: 6000
+2025-03-21 09:53:24,193 - INFO - ===========================
+
+2025-03-21 09:53:25,325 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=6000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:25,364 - INFO - Fetched 1000 items starting at offset 6000
+2025-03-21 09:53:25,754 - INFO - ✅ Batch 7, Chunk 1/10: Sent 100 items to SQS. MessageId: f83354a0-4d66-4534-b378-b60a309fd694
+2025-03-21 09:53:25,974 - INFO - ✅ Batch 7, Chunk 2/10: Sent 100 items to SQS. MessageId: d179547b-f76b-4e12-9d5b-f14215ea392a
+2025-03-21 09:53:26,191 - INFO - ✅ Batch 7, Chunk 3/10: Sent 100 items to SQS. MessageId: 76080f12-8dcb-43e5-8ffc-e9e26707362c
+2025-03-21 09:53:26,415 - INFO - ✅ Batch 7, Chunk 4/10: Sent 100 items to SQS. MessageId: f6e7188e-17dd-4462-909b-b514d98b356a
+2025-03-21 09:53:26,631 - INFO - ✅ Batch 7, Chunk 5/10: Sent 100 items to SQS. MessageId: e0893ee9-ff46-4018-95c9-6ce2bf845373
+2025-03-21 09:53:26,851 - INFO - ✅ Batch 7, Chunk 6/10: Sent 100 items to SQS. MessageId: 7424f7a5-b805-4866-a5ea-e99058a3261c
+2025-03-21 09:53:27,067 - INFO - ✅ Batch 7, Chunk 7/10: Sent 100 items to SQS. MessageId: 932f4acd-922b-425f-bb78-0afd304dfbff
+2025-03-21 09:53:27,285 - INFO - ✅ Batch 7, Chunk 8/10: Sent 100 items to SQS. MessageId: 37d7e66e-6884-49cf-bd7f-2d13c5942499
+2025-03-21 09:53:27,504 - INFO - ✅ Batch 7, Chunk 9/10: Sent 100 items to SQS. MessageId: f4485112-b826-4bca-8587-b6ab0059e2b7
+2025-03-21 09:53:27,727 - INFO - ✅ Batch 7, Chunk 10/10: Sent 100 items to SQS. MessageId: 905f1194-db7b-43d8-8f4b-78032e4786cd
+2025-03-21 09:53:27,727 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:27,727 - INFO - Total items sent: 7000
+2025-03-21 09:53:27,727 - INFO - Failed batches: 0
+2025-03-21 09:53:27,727 - INFO - Processing rate: 282.82 items/second
+2025-03-21 09:53:27,727 - INFO - Elapsed time: 24.75 seconds
+2025-03-21 09:53:27,727 - INFO - Current offset: 7000
+2025-03-21 09:53:27,728 - INFO - ===========================
+
+2025-03-21 09:53:28,848 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=7000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:28,894 - INFO - Fetched 1000 items starting at offset 7000
+2025-03-21 09:53:29,287 - INFO - ✅ Batch 8, Chunk 1/10: Sent 100 items to SQS. MessageId: 0b2e391e-1f4e-4cc4-a742-d92ffa5be754
+2025-03-21 09:53:29,505 - INFO - ✅ Batch 8, Chunk 2/10: Sent 100 items to SQS. MessageId: f3ba9e8e-9aa2-4216-a192-eb0518d12d3f
+2025-03-21 09:53:29,723 - INFO - ✅ Batch 8, Chunk 3/10: Sent 100 items to SQS. MessageId: bba37590-f629-4c2b-89b7-0e2200356ca3
+2025-03-21 09:53:29,939 - INFO - ✅ Batch 8, Chunk 4/10: Sent 100 items to SQS. MessageId: 96b7851f-b069-4f93-9c65-ea03f2042ee8
+2025-03-21 09:53:30,210 - INFO - ✅ Batch 8, Chunk 5/10: Sent 100 items to SQS. MessageId: 8cb2ee0b-e81e-450b-b577-060e45550684
+2025-03-21 09:53:30,437 - INFO - ✅ Batch 8, Chunk 6/10: Sent 100 items to SQS. MessageId: ab0723e3-9012-40e6-85b4-433f08c0bc28
+2025-03-21 09:53:30,655 - INFO - ✅ Batch 8, Chunk 7/10: Sent 100 items to SQS. MessageId: aa916262-0aa8-430e-9bd4-cae8373ea9b7
+2025-03-21 09:53:30,997 - INFO - ✅ Batch 8, Chunk 8/10: Sent 100 items to SQS. MessageId: f02ca476-2049-4cc6-89f2-c7e1036997d1
+2025-03-21 09:53:31,299 - INFO - ✅ Batch 8, Chunk 9/10: Sent 100 items to SQS. MessageId: 35a8b5e0-113f-4c86-ab20-2f4396198a50
+2025-03-21 09:53:31,517 - INFO - ✅ Batch 8, Chunk 10/10: Sent 100 items to SQS. MessageId: cbaf333f-7811-41c8-aaec-0ce60300c71c
+2025-03-21 09:53:31,517 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:31,517 - INFO - Total items sent: 8000
+2025-03-21 09:53:31,517 - INFO - Failed batches: 0
+2025-03-21 09:53:31,517 - INFO - Processing rate: 280.30 items/second
+2025-03-21 09:53:31,517 - INFO - Elapsed time: 28.54 seconds
+2025-03-21 09:53:31,518 - INFO - Current offset: 8000
+2025-03-21 09:53:31,518 - INFO - ===========================
+
+2025-03-21 09:53:32,626 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=8000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:32,667 - INFO - Fetched 1000 items starting at offset 8000
+2025-03-21 09:53:33,704 - INFO - ✅ Batch 9, Chunk 1/10: Sent 100 items to SQS. MessageId: 70269783-60d4-4741-b999-b838485901bf
+2025-03-21 09:53:34,018 - INFO - ✅ Batch 9, Chunk 2/10: Sent 100 items to SQS. MessageId: 9c280561-885b-484a-9506-404871fb687b
+2025-03-21 09:53:34,233 - INFO - ✅ Batch 9, Chunk 3/10: Sent 100 items to SQS. MessageId: f541fea4-361f-46cf-8647-6dd6b521584d
+2025-03-21 09:53:34,446 - INFO - ✅ Batch 9, Chunk 4/10: Sent 100 items to SQS. MessageId: b959a878-3f0e-4a75-af0a-7781fe2829ac
+2025-03-21 09:53:34,660 - INFO - ✅ Batch 9, Chunk 5/10: Sent 100 items to SQS. MessageId: adf1fc62-ee3c-482f-bbf7-035f9b7c5cb5
+2025-03-21 09:53:34,880 - INFO - ✅ Batch 9, Chunk 6/10: Sent 100 items to SQS. MessageId: 85653b94-abfa-42bb-9537-1009d1113b00
+2025-03-21 09:53:35,096 - INFO - ✅ Batch 9, Chunk 7/10: Sent 100 items to SQS. MessageId: 73ab87a0-7cf6-4c96-afb2-29b3e48f90b2
+2025-03-21 09:53:35,308 - INFO - ✅ Batch 9, Chunk 8/10: Sent 100 items to SQS. MessageId: 39390b99-e341-4b84-9f38-a4f4d7ae1608
+2025-03-21 09:53:35,522 - INFO - ✅ Batch 9, Chunk 9/10: Sent 100 items to SQS. MessageId: 98aaca5d-8781-455b-9e34-5a1dc8f19a13
+2025-03-21 09:53:35,739 - INFO - ✅ Batch 9, Chunk 10/10: Sent 100 items to SQS. MessageId: 9ea9a79c-6462-4454-bc90-9b859011f92c
+2025-03-21 09:53:35,739 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:35,740 - INFO - Total items sent: 9000
+2025-03-21 09:53:35,740 - INFO - Failed batches: 0
+2025-03-21 09:53:35,740 - INFO - Processing rate: 274.70 items/second
+2025-03-21 09:53:35,740 - INFO - Elapsed time: 32.76 seconds
+2025-03-21 09:53:35,740 - INFO - Current offset: 9000
+2025-03-21 09:53:35,740 - INFO - ===========================
+
+2025-03-21 09:53:36,981 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=9000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:37,001 - INFO - Fetched 1000 items starting at offset 9000
+2025-03-21 09:53:37,397 - INFO - ✅ Batch 10, Chunk 1/10: Sent 100 items to SQS. MessageId: 10cc24e8-d693-4f0f-a6a9-1d2e3c437862
+2025-03-21 09:53:37,616 - INFO - ✅ Batch 10, Chunk 2/10: Sent 100 items to SQS. MessageId: bdda54bf-e1f6-4a22-8a95-831552ba2cd6
+2025-03-21 09:53:37,836 - INFO - ✅ Batch 10, Chunk 3/10: Sent 100 items to SQS. MessageId: 983a6e1d-7777-424b-8804-41527cfb3d5c
+2025-03-21 09:53:38,051 - INFO - ✅ Batch 10, Chunk 4/10: Sent 100 items to SQS. MessageId: 36f63336-6808-441a-9c2f-b65f558738f4
+2025-03-21 09:53:38,269 - INFO - ✅ Batch 10, Chunk 5/10: Sent 100 items to SQS. MessageId: e3a9be79-ed13-42c6-985b-8742c9a33a4b
+2025-03-21 09:53:38,512 - INFO - ✅ Batch 10, Chunk 6/10: Sent 100 items to SQS. MessageId: b4113163-dcb2-4e30-86d0-92105595fb13
+2025-03-21 09:53:38,725 - INFO - ✅ Batch 10, Chunk 7/10: Sent 100 items to SQS. MessageId: b228165b-2572-4d0d-be16-14f4b10e82d7
+2025-03-21 09:53:38,939 - INFO - ✅ Batch 10, Chunk 8/10: Sent 100 items to SQS. MessageId: 96162580-18f1-4ab9-9e19-9f05f476e889
+2025-03-21 09:53:39,153 - INFO - ✅ Batch 10, Chunk 9/10: Sent 100 items to SQS. MessageId: d1c9c8df-0962-461c-a814-17e1d71588e1
+2025-03-21 09:53:39,366 - INFO - ✅ Batch 10, Chunk 10/10: Sent 100 items to SQS. MessageId: 2cb11530-6df8-4428-a394-444ef8c498cc
+2025-03-21 09:53:39,367 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:39,367 - INFO - Total items sent: 10000
+2025-03-21 09:53:39,367 - INFO - Failed batches: 0
+2025-03-21 09:53:39,367 - INFO - Processing rate: 274.80 items/second
+2025-03-21 09:53:39,367 - INFO - Elapsed time: 36.39 seconds
+2025-03-21 09:53:39,367 - INFO - Current offset: 10000
+2025-03-21 09:53:39,367 - INFO - ===========================
+
+2025-03-21 09:53:40,477 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=10000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:40,741 - INFO - Fetched 1000 items starting at offset 10000
+2025-03-21 09:53:41,149 - INFO - ✅ Batch 11, Chunk 1/10: Sent 100 items to SQS. MessageId: ecad60d6-b6ed-4a52-9534-7ffef2234138
+2025-03-21 09:53:41,363 - INFO - ✅ Batch 11, Chunk 2/10: Sent 100 items to SQS. MessageId: 438e4fa1-72cb-40a6-aa8a-b8b51d1f26fe
+2025-03-21 09:53:41,578 - INFO - ✅ Batch 11, Chunk 3/10: Sent 100 items to SQS. MessageId: b4703bdf-7ad9-48b1-bab4-2cfc3f59fa25
+2025-03-21 09:53:41,801 - INFO - ✅ Batch 11, Chunk 4/10: Sent 100 items to SQS. MessageId: 8474a902-7925-4e5a-9464-cbd96a85518b
+2025-03-21 09:53:42,015 - INFO - ✅ Batch 11, Chunk 5/10: Sent 100 items to SQS. MessageId: 2095d406-0ec3-48bb-9bac-a5417438fa9f
+2025-03-21 09:53:42,238 - INFO - ✅ Batch 11, Chunk 6/10: Sent 100 items to SQS. MessageId: e942b89f-4eab-4a9f-b429-f36fe6d90507
+2025-03-21 09:53:42,452 - INFO - ✅ Batch 11, Chunk 7/10: Sent 100 items to SQS. MessageId: 68dff93b-417b-4045-ab31-597b7cccd363
+2025-03-21 09:53:42,667 - INFO - ✅ Batch 11, Chunk 8/10: Sent 100 items to SQS. MessageId: 5716f804-4b58-406a-9091-fcce469a29c3
+2025-03-21 09:53:42,882 - INFO - ✅ Batch 11, Chunk 9/10: Sent 100 items to SQS. MessageId: 5264b6a2-49fc-41bc-bedd-f4957a74fb3d
+2025-03-21 09:53:43,097 - INFO - ✅ Batch 11, Chunk 10/10: Sent 100 items to SQS. MessageId: e5f423f4-593e-40d6-b58d-3c35ae79eebd
+2025-03-21 09:53:43,097 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:43,102 - INFO - Total items sent: 11000
+2025-03-21 09:53:43,102 - INFO - Failed batches: 0
+2025-03-21 09:53:43,102 - INFO - Processing rate: 274.17 items/second
+2025-03-21 09:53:43,102 - INFO - Elapsed time: 40.12 seconds
+2025-03-21 09:53:43,102 - INFO - Current offset: 11000
+2025-03-21 09:53:43,102 - INFO - ===========================
+
+2025-03-21 09:53:44,208 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=11000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 09:53:44,251 - INFO - Fetched 1000 items starting at offset 11000
+2025-03-21 09:53:44,645 - INFO - ✅ Batch 12, Chunk 1/10: Sent 100 items to SQS. MessageId: 6ef1c681-a71f-4c2f-bc5a-731d61e03f88
+2025-03-21 09:53:44,810 - INFO - 
+Processing interrupted by user. Current progress saved.
+2025-03-21 09:53:44,811 - INFO - 
+=== Processing Statistics ===
+2025-03-21 09:53:44,811 - INFO - Total items sent: 11100
+2025-03-21 09:53:44,811 - INFO - Failed batches: 0
+2025-03-21 09:53:44,811 - INFO - Processing rate: 265.33 items/second
+2025-03-21 09:53:44,811 - INFO - Elapsed time: 41.83 seconds
+2025-03-21 09:53:44,811 - INFO - Current offset: 11000
+2025-03-21 09:53:44,811 - INFO - ===========================
+
+2025-03-21 09:53:44,811 - INFO - Processing completed.
+2025-03-21 12:53:46,959 - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-03-21 12:53:47,930 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=0&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:53:48,056 - INFO - Fetched 1000 items starting at offset 0
+2025-03-21 12:53:48,832 - INFO - ✅ Batch 1, Chunk 1/10: Sent 100 items to SQS. MessageId: aa1f2fa5-32f8-42d4-954a-a53fd2fe337a
+2025-03-21 12:53:49,058 - INFO - ✅ Batch 1, Chunk 2/10: Sent 100 items to SQS. MessageId: 4ae7ce84-ee60-4a47-bdf9-a49f961f1a21
+2025-03-21 12:53:49,281 - INFO - ✅ Batch 1, Chunk 3/10: Sent 100 items to SQS. MessageId: 66e7b046-4544-4d9a-b070-ac6f908df473
+2025-03-21 12:53:49,502 - INFO - ✅ Batch 1, Chunk 4/10: Sent 100 items to SQS. MessageId: d14f5b52-19b1-42e2-89c3-7e49c5a6da48
+2025-03-21 12:53:49,719 - INFO - ✅ Batch 1, Chunk 5/10: Sent 100 items to SQS. MessageId: c3f6fcaf-cb97-439b-b9aa-3e3a624486fa
+2025-03-21 12:53:49,937 - INFO - ✅ Batch 1, Chunk 6/10: Sent 100 items to SQS. MessageId: 70c88d7e-c391-43f9-a50e-fedfe0c474d0
+2025-03-21 12:53:50,155 - INFO - ✅ Batch 1, Chunk 7/10: Sent 100 items to SQS. MessageId: 4c367adb-58b3-49dc-b7fb-3d3ba3f1ad0d
+2025-03-21 12:53:50,374 - INFO - ✅ Batch 1, Chunk 8/10: Sent 100 items to SQS. MessageId: 5b2d1575-a988-46c0-8382-788026d5787e
+2025-03-21 12:53:50,595 - INFO - ✅ Batch 1, Chunk 9/10: Sent 100 items to SQS. MessageId: 99e593ee-c2a1-4b88-9fe8-1735ecd34ef2
+2025-03-21 12:53:50,811 - INFO - ✅ Batch 1, Chunk 10/10: Sent 100 items to SQS. MessageId: 91973d45-f670-4794-bcdb-d39912e739d3
+2025-03-21 12:53:50,811 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:53:50,811 - INFO - Total items sent: 1000
+2025-03-21 12:53:50,811 - INFO - Failed batches: 0
+2025-03-21 12:53:50,811 - INFO - Processing rate: 263.03 items/second
+2025-03-21 12:53:50,811 - INFO - Elapsed time: 3.80 seconds
+2025-03-21 12:53:50,811 - INFO - Current offset: 1000
+2025-03-21 12:53:50,811 - INFO - ===========================
+
+2025-03-21 12:53:51,934 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=1000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:53:51,985 - INFO - Fetched 1000 items starting at offset 1000
+2025-03-21 12:53:52,384 - INFO - ✅ Batch 2, Chunk 1/10: Sent 100 items to SQS. MessageId: 38f68b58-86e2-413f-8157-2e253c2b0f3b
+2025-03-21 12:53:52,602 - INFO - ✅ Batch 2, Chunk 2/10: Sent 100 items to SQS. MessageId: 3f480e1a-56b0-4afc-a06c-265b01e06993
+2025-03-21 12:53:52,827 - INFO - ✅ Batch 2, Chunk 3/10: Sent 100 items to SQS. MessageId: c7c6025c-6a4f-4e3d-ad99-8bd7c41411f8
+2025-03-21 12:53:53,045 - INFO - ✅ Batch 2, Chunk 4/10: Sent 100 items to SQS. MessageId: 6c6abadc-4b8e-4e96-befc-ca0f0d6744c2
+2025-03-21 12:53:53,264 - INFO - ✅ Batch 2, Chunk 5/10: Sent 100 items to SQS. MessageId: 8ea51395-2464-4079-8069-b73599b2c254
+2025-03-21 12:53:53,483 - INFO - ✅ Batch 2, Chunk 6/10: Sent 100 items to SQS. MessageId: b786c527-1e5f-4c0e-b391-211af991eb56
+2025-03-21 12:53:53,700 - INFO - ✅ Batch 2, Chunk 7/10: Sent 100 items to SQS. MessageId: 46532450-6204-444e-9a54-5c6aced1a86f
+2025-03-21 12:53:53,919 - INFO - ✅ Batch 2, Chunk 8/10: Sent 100 items to SQS. MessageId: e6a28211-cd56-494f-9914-3b8c1a63d14f
+2025-03-21 12:53:54,139 - INFO - ✅ Batch 2, Chunk 9/10: Sent 100 items to SQS. MessageId: 6c821522-f66e-4518-9243-9f2a48d6c0e6
+2025-03-21 12:53:54,367 - INFO - ✅ Batch 2, Chunk 10/10: Sent 100 items to SQS. MessageId: 8e48a303-d6aa-4575-a263-2a18211a9a82
+2025-03-21 12:53:54,367 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:53:54,367 - INFO - Total items sent: 2000
+2025-03-21 12:53:54,367 - INFO - Failed batches: 0
+2025-03-21 12:53:54,367 - INFO - Processing rate: 271.83 items/second
+2025-03-21 12:53:54,367 - INFO - Elapsed time: 7.36 seconds
+2025-03-21 12:53:54,367 - INFO - Current offset: 2000
+2025-03-21 12:53:54,367 - INFO - ===========================
+
+2025-03-21 12:53:55,504 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=2000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:53:55,546 - INFO - Fetched 1000 items starting at offset 2000
+2025-03-21 12:53:55,950 - INFO - ✅ Batch 3, Chunk 1/10: Sent 100 items to SQS. MessageId: 5998a319-a76a-49a0-829b-9b5d6b6b217c
+2025-03-21 12:53:56,167 - INFO - ✅ Batch 3, Chunk 2/10: Sent 100 items to SQS. MessageId: 1276c543-3297-44c5-bd5f-032d8b88267f
+2025-03-21 12:53:56,383 - INFO - ✅ Batch 3, Chunk 3/10: Sent 100 items to SQS. MessageId: f6ea022c-bb0d-417e-ba53-90fcac863f31
+2025-03-21 12:53:56,600 - INFO - ✅ Batch 3, Chunk 4/10: Sent 100 items to SQS. MessageId: 7f09153e-af74-4984-a69a-5ffd089fbc68
+2025-03-21 12:53:56,815 - INFO - ✅ Batch 3, Chunk 5/10: Sent 100 items to SQS. MessageId: 90d707b8-6358-4616-8e43-5dc30c001b02
+2025-03-21 12:53:57,033 - INFO - ✅ Batch 3, Chunk 6/10: Sent 100 items to SQS. MessageId: 38c564ab-6e64-4005-8c80-b320f1a031ba
+2025-03-21 12:53:57,249 - INFO - ✅ Batch 3, Chunk 7/10: Sent 100 items to SQS. MessageId: 8b6025fe-2c4d-440c-92e1-3341ae74d2ea
+2025-03-21 12:53:57,469 - INFO - ✅ Batch 3, Chunk 8/10: Sent 100 items to SQS. MessageId: 88c33b13-561e-49ba-bea1-fe7d807ce1c5
+2025-03-21 12:53:57,687 - INFO - ✅ Batch 3, Chunk 9/10: Sent 100 items to SQS. MessageId: 9ce8a768-77bf-49be-a07e-feaf56a2187e
+2025-03-21 12:53:57,913 - INFO - ✅ Batch 3, Chunk 10/10: Sent 100 items to SQS. MessageId: e0f5437c-d3f6-44b7-82ca-e8efe1da7bcd
+2025-03-21 12:53:57,913 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:53:57,913 - INFO - Total items sent: 3000
+2025-03-21 12:53:57,913 - INFO - Failed batches: 0
+2025-03-21 12:53:57,913 - INFO - Processing rate: 275.14 items/second
+2025-03-21 12:53:57,913 - INFO - Elapsed time: 10.90 seconds
+2025-03-21 12:53:57,913 - INFO - Current offset: 3000
+2025-03-21 12:53:57,913 - INFO - ===========================
+
+2025-03-21 12:53:59,042 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=3000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:53:59,317 - INFO - Fetched 1000 items starting at offset 3000
+2025-03-21 12:53:59,716 - INFO - ✅ Batch 4, Chunk 1/10: Sent 100 items to SQS. MessageId: d83dd60e-eeee-41e3-9424-575ea222cb77
+2025-03-21 12:53:59,933 - INFO - ✅ Batch 4, Chunk 2/10: Sent 100 items to SQS. MessageId: 95ca8146-dd69-466d-b6f7-e2c2c0fdcf01
+2025-03-21 12:54:00,155 - INFO - ✅ Batch 4, Chunk 3/10: Sent 100 items to SQS. MessageId: ad1dbf77-d0fb-4a09-8369-b031e745eb0e
+2025-03-21 12:54:00,372 - INFO - ✅ Batch 4, Chunk 4/10: Sent 100 items to SQS. MessageId: 9c8b1db6-8ac4-400a-934e-2d99b677558d
+2025-03-21 12:54:00,593 - INFO - ✅ Batch 4, Chunk 5/10: Sent 100 items to SQS. MessageId: 6c4ee8fc-98da-4a7d-abd1-232cf981f343
+2025-03-21 12:54:00,814 - INFO - ✅ Batch 4, Chunk 6/10: Sent 100 items to SQS. MessageId: 5a2fb6ae-6463-4041-98d2-2785907499e8
+2025-03-21 12:54:01,033 - INFO - ✅ Batch 4, Chunk 7/10: Sent 100 items to SQS. MessageId: 0ff5838a-4431-49e5-bf7e-ddfdff31140b
+2025-03-21 12:54:01,254 - INFO - ✅ Batch 4, Chunk 8/10: Sent 100 items to SQS. MessageId: e2fe615c-4347-4a05-9162-0b0a71db060a
+2025-03-21 12:54:01,473 - INFO - ✅ Batch 4, Chunk 9/10: Sent 100 items to SQS. MessageId: ad6c245c-d6b9-4309-9a60-f28d308ba93d
+2025-03-21 12:54:01,690 - INFO - ✅ Batch 4, Chunk 10/10: Sent 100 items to SQS. MessageId: 5cd1131d-9264-4a03-b0ff-1e3ed4499051
+2025-03-21 12:54:01,690 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:01,690 - INFO - Total items sent: 4000
+2025-03-21 12:54:01,690 - INFO - Failed batches: 0
+2025-03-21 12:54:01,690 - INFO - Processing rate: 272.47 items/second
+2025-03-21 12:54:01,690 - INFO - Elapsed time: 14.68 seconds
+2025-03-21 12:54:01,690 - INFO - Current offset: 4000
+2025-03-21 12:54:01,690 - INFO - ===========================
+
+2025-03-21 12:54:02,812 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=4000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:02,853 - INFO - Fetched 1000 items starting at offset 4000
+2025-03-21 12:54:03,253 - INFO - ✅ Batch 5, Chunk 1/10: Sent 100 items to SQS. MessageId: ce4fbe91-72d6-4d40-9d10-cfd472bafe5c
+2025-03-21 12:54:03,474 - INFO - ✅ Batch 5, Chunk 2/10: Sent 100 items to SQS. MessageId: ca46c710-bcd9-480c-b6ea-2f57bbc6a6b5
+2025-03-21 12:54:03,711 - INFO - ✅ Batch 5, Chunk 3/10: Sent 100 items to SQS. MessageId: 9b0f2efe-db9f-416c-b0c3-4d13a9cf1a26
+2025-03-21 12:54:03,926 - INFO - ✅ Batch 5, Chunk 4/10: Sent 100 items to SQS. MessageId: 394f79ff-2965-4f4c-96a9-5289da6514ca
+2025-03-21 12:54:04,144 - INFO - ✅ Batch 5, Chunk 5/10: Sent 100 items to SQS. MessageId: 3990a509-1767-4493-84f4-74373b2b7e6a
+2025-03-21 12:54:04,362 - INFO - ✅ Batch 5, Chunk 6/10: Sent 100 items to SQS. MessageId: bcf898e3-f2c0-4f77-90c2-b6d3a7e60c10
+2025-03-21 12:54:04,579 - INFO - ✅ Batch 5, Chunk 7/10: Sent 100 items to SQS. MessageId: c7545fa1-57c8-4762-a7b6-b3c28b57653f
+2025-03-21 12:54:04,796 - INFO - ✅ Batch 5, Chunk 8/10: Sent 100 items to SQS. MessageId: bfbc3579-736b-4736-b691-ad4006f77318
+2025-03-21 12:54:05,066 - INFO - ✅ Batch 5, Chunk 9/10: Sent 100 items to SQS. MessageId: c755267e-c88b-4173-9e6c-5d43782976ee
+2025-03-21 12:54:05,285 - INFO - ✅ Batch 5, Chunk 10/10: Sent 100 items to SQS. MessageId: 0de4b797-3f57-4cb0-82ba-658257e4e2e5
+2025-03-21 12:54:05,285 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:05,285 - INFO - Total items sent: 5000
+2025-03-21 12:54:05,285 - INFO - Failed batches: 0
+2025-03-21 12:54:05,285 - INFO - Processing rate: 273.59 items/second
+2025-03-21 12:54:05,285 - INFO - Elapsed time: 18.28 seconds
+2025-03-21 12:54:05,286 - INFO - Current offset: 5000
+2025-03-21 12:54:05,286 - INFO - ===========================
+
+2025-03-21 12:54:06,420 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=5000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:06,478 - INFO - Fetched 1000 items starting at offset 5000
+2025-03-21 12:54:06,879 - INFO - ✅ Batch 6, Chunk 1/10: Sent 100 items to SQS. MessageId: b668f5ad-14d4-41a5-923b-daf298b46dff
+2025-03-21 12:54:07,099 - INFO - ✅ Batch 6, Chunk 2/10: Sent 100 items to SQS. MessageId: f5e77531-eb22-43d2-a8a0-af240101113c
+2025-03-21 12:54:07,317 - INFO - ✅ Batch 6, Chunk 3/10: Sent 100 items to SQS. MessageId: ceefd054-5b8a-4a81-a129-c35b655a3e3a
+2025-03-21 12:54:07,533 - INFO - ✅ Batch 6, Chunk 4/10: Sent 100 items to SQS. MessageId: 8ca7f1b6-3a25-4c38-aa99-d24869318e17
+2025-03-21 12:54:07,752 - INFO - ✅ Batch 6, Chunk 5/10: Sent 100 items to SQS. MessageId: 39277272-816e-480c-84d7-1e8df5de5d10
+2025-03-21 12:54:07,970 - INFO - ✅ Batch 6, Chunk 6/10: Sent 100 items to SQS. MessageId: 0ff0c6ee-7a8d-45ce-8bb7-a6c448c7e3ac
+2025-03-21 12:54:08,190 - INFO - ✅ Batch 6, Chunk 7/10: Sent 100 items to SQS. MessageId: dff9f4bc-589f-413a-b7a2-56b28e721ae5
+2025-03-21 12:54:08,407 - INFO - ✅ Batch 6, Chunk 8/10: Sent 100 items to SQS. MessageId: cfe84fba-13a5-48d7-b16e-585a9c95f79c
+2025-03-21 12:54:08,624 - INFO - ✅ Batch 6, Chunk 9/10: Sent 100 items to SQS. MessageId: 0a6f218d-8398-4258-8d3b-a447cf300c48
+2025-03-21 12:54:08,845 - INFO - ✅ Batch 6, Chunk 10/10: Sent 100 items to SQS. MessageId: d6946fed-e572-4184-8e4f-4e16d8fba3d9
+2025-03-21 12:54:08,845 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:08,845 - INFO - Total items sent: 6000
+2025-03-21 12:54:08,845 - INFO - Failed batches: 0
+2025-03-21 12:54:08,845 - INFO - Processing rate: 274.78 items/second
+2025-03-21 12:54:08,845 - INFO - Elapsed time: 21.84 seconds
+2025-03-21 12:54:08,846 - INFO - Current offset: 6000
+2025-03-21 12:54:08,846 - INFO - ===========================
+
+2025-03-21 12:54:09,977 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=6000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:10,246 - INFO - Fetched 1000 items starting at offset 6000
+2025-03-21 12:54:10,644 - INFO - ✅ Batch 7, Chunk 1/10: Sent 100 items to SQS. MessageId: c59b1f7f-f1b8-42fd-99c4-f007c3500202
+2025-03-21 12:54:10,864 - INFO - ✅ Batch 7, Chunk 2/10: Sent 100 items to SQS. MessageId: 0bdde21f-572d-4de8-8cfe-5b951884c9c1
+2025-03-21 12:54:11,082 - INFO - ✅ Batch 7, Chunk 3/10: Sent 100 items to SQS. MessageId: 3a0427ac-37e6-4e12-8481-049fd5d76932
+2025-03-21 12:54:11,300 - INFO - ✅ Batch 7, Chunk 4/10: Sent 100 items to SQS. MessageId: 9a387aba-2444-42ac-b1b0-7a3396b14102
+2025-03-21 12:54:11,520 - INFO - ✅ Batch 7, Chunk 5/10: Sent 100 items to SQS. MessageId: 273eb6a3-bf66-4651-8a12-64df79c952fa
+2025-03-21 12:54:11,738 - INFO - ✅ Batch 7, Chunk 6/10: Sent 100 items to SQS. MessageId: 2732bced-82ec-4819-bf4b-b4458417166d
+2025-03-21 12:54:11,955 - INFO - ✅ Batch 7, Chunk 7/10: Sent 100 items to SQS. MessageId: 0db68b33-d185-4e60-ba81-b37e9fc5211e
+2025-03-21 12:54:12,206 - INFO - ✅ Batch 7, Chunk 8/10: Sent 100 items to SQS. MessageId: bc0b3967-c7ba-475e-844a-18111514df4a
+2025-03-21 12:54:12,425 - INFO - ✅ Batch 7, Chunk 9/10: Sent 100 items to SQS. MessageId: ac5ec0eb-2812-467c-9d35-20ae5e402fdc
+2025-03-21 12:54:12,644 - INFO - ✅ Batch 7, Chunk 10/10: Sent 100 items to SQS. MessageId: 9a35a3c6-7b8a-4e41-8b60-b2c7ed6bf9cf
+2025-03-21 12:54:12,644 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:12,644 - INFO - Total items sent: 7000
+2025-03-21 12:54:12,644 - INFO - Failed batches: 0
+2025-03-21 12:54:12,644 - INFO - Processing rate: 273.07 items/second
+2025-03-21 12:54:12,644 - INFO - Elapsed time: 25.63 seconds
+2025-03-21 12:54:12,644 - INFO - Current offset: 7000
+2025-03-21 12:54:12,644 - INFO - ===========================
+
+2025-03-21 12:54:13,759 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=7000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:13,800 - INFO - Fetched 1000 items starting at offset 7000
+2025-03-21 12:54:14,212 - INFO - ✅ Batch 8, Chunk 1/10: Sent 100 items to SQS. MessageId: 7485e706-c5e8-4812-936b-c4f6c682ca73
+2025-03-21 12:54:14,430 - INFO - ✅ Batch 8, Chunk 2/10: Sent 100 items to SQS. MessageId: 211254fd-a456-4695-a832-d0ddbcd9c816
+2025-03-21 12:54:14,651 - INFO - ✅ Batch 8, Chunk 3/10: Sent 100 items to SQS. MessageId: 92bab5ab-21d7-4b1f-9ab7-162962a92a6a
+2025-03-21 12:54:14,874 - INFO - ✅ Batch 8, Chunk 4/10: Sent 100 items to SQS. MessageId: 181274cb-8e4e-407b-8db7-2c2c2547cd6d
+2025-03-21 12:54:15,099 - INFO - ✅ Batch 8, Chunk 5/10: Sent 100 items to SQS. MessageId: 5af62b6a-c0a7-4147-9999-9c92e5554677
+2025-03-21 12:54:15,322 - INFO - ✅ Batch 8, Chunk 6/10: Sent 100 items to SQS. MessageId: a3b6d5e4-3a1c-49ea-a6aa-71934ce3c31b
+2025-03-21 12:54:15,683 - INFO - ✅ Batch 8, Chunk 7/10: Sent 100 items to SQS. MessageId: f128d336-41f8-4fb1-bf2a-6e53cebfefc3
+2025-03-21 12:54:16,001 - INFO - ✅ Batch 8, Chunk 8/10: Sent 100 items to SQS. MessageId: a17603c8-5833-46c3-9a95-88a6b0698288
+2025-03-21 12:54:16,221 - INFO - ✅ Batch 8, Chunk 9/10: Sent 100 items to SQS. MessageId: 3fd46fe8-f296-4e2d-84c8-de2225de89e4
+2025-03-21 12:54:16,464 - INFO - ✅ Batch 8, Chunk 10/10: Sent 100 items to SQS. MessageId: 39abd2c8-fb19-4691-9a07-1992d2843ac2
+2025-03-21 12:54:16,465 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:16,465 - INFO - Total items sent: 8000
+2025-03-21 12:54:16,465 - INFO - Failed batches: 0
+2025-03-21 12:54:16,465 - INFO - Processing rate: 271.60 items/second
+2025-03-21 12:54:16,465 - INFO - Elapsed time: 29.46 seconds
+2025-03-21 12:54:16,465 - INFO - Current offset: 8000
+2025-03-21 12:54:16,465 - INFO - ===========================
+
+2025-03-21 12:54:17,599 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=8000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:17,646 - INFO - Fetched 1000 items starting at offset 8000
+2025-03-21 12:54:18,439 - INFO - ✅ Batch 9, Chunk 1/10: Sent 100 items to SQS. MessageId: 7223df57-9c7a-4266-a1da-f72d0afd5672
+2025-03-21 12:54:18,760 - INFO - ✅ Batch 9, Chunk 2/10: Sent 100 items to SQS. MessageId: 727cd9c8-e1a4-4149-9dcd-8d0f4546dccf
+2025-03-21 12:54:18,978 - INFO - ✅ Batch 9, Chunk 3/10: Sent 100 items to SQS. MessageId: c6f003d2-b6a8-4d0f-a453-07ba5b3532a6
+2025-03-21 12:54:19,194 - INFO - ✅ Batch 9, Chunk 4/10: Sent 100 items to SQS. MessageId: 004ee570-b04a-4acb-8eb0-89b582b5e4cb
+2025-03-21 12:54:19,414 - INFO - ✅ Batch 9, Chunk 5/10: Sent 100 items to SQS. MessageId: fdaa6cfa-ddd0-4fdc-83ee-64548106b951
+2025-03-21 12:54:19,630 - INFO - ✅ Batch 9, Chunk 6/10: Sent 100 items to SQS. MessageId: ea579495-f9c9-4bfa-8ca8-98ab7d7a889e
+2025-03-21 12:54:19,850 - INFO - ✅ Batch 9, Chunk 7/10: Sent 100 items to SQS. MessageId: f27995ed-3ed2-4d6a-833c-a527cdcd0fd8
+2025-03-21 12:54:20,068 - INFO - ✅ Batch 9, Chunk 8/10: Sent 100 items to SQS. MessageId: c61f87dd-a2bb-4326-8185-c45fa7d0c044
+2025-03-21 12:54:20,287 - INFO - ✅ Batch 9, Chunk 9/10: Sent 100 items to SQS. MessageId: 852dc5b2-dfd8-4fff-ae7b-19073346c8e6
+2025-03-21 12:54:20,503 - INFO - ✅ Batch 9, Chunk 10/10: Sent 100 items to SQS. MessageId: 81308767-f281-42c9-8340-f08f3bdede2e
+2025-03-21 12:54:20,503 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:20,503 - INFO - Total items sent: 9000
+2025-03-21 12:54:20,503 - INFO - Failed batches: 0
+2025-03-21 12:54:20,503 - INFO - Processing rate: 268.71 items/second
+2025-03-21 12:54:20,503 - INFO - Elapsed time: 33.49 seconds
+2025-03-21 12:54:20,504 - INFO - Current offset: 9000
+2025-03-21 12:54:20,504 - INFO - ===========================
+
+2025-03-21 12:54:21,616 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=9000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:21,892 - INFO - Fetched 1000 items starting at offset 9000
+2025-03-21 12:54:22,286 - INFO - ✅ Batch 10, Chunk 1/10: Sent 100 items to SQS. MessageId: 01d49d4a-a9ac-4f61-a9e1-6468303694b6
+2025-03-21 12:54:22,504 - INFO - ✅ Batch 10, Chunk 2/10: Sent 100 items to SQS. MessageId: ddb171bf-7e56-4ae8-bce5-79ef7f846094
+2025-03-21 12:54:22,722 - INFO - ✅ Batch 10, Chunk 3/10: Sent 100 items to SQS. MessageId: 33a56ba4-945f-47c6-9c7b-27e5a277ed8a
+2025-03-21 12:54:23,002 - INFO - ✅ Batch 10, Chunk 4/10: Sent 100 items to SQS. MessageId: d37ca376-e598-4dca-aacb-42d1893cb2d3
+2025-03-21 12:54:23,224 - INFO - ✅ Batch 10, Chunk 5/10: Sent 100 items to SQS. MessageId: 12c4d2d3-c268-4150-9748-684094fc4695
+2025-03-21 12:54:23,442 - INFO - ✅ Batch 10, Chunk 6/10: Sent 100 items to SQS. MessageId: 740ddff9-0ed5-4a41-8e17-6a26bec472db
+2025-03-21 12:54:23,658 - INFO - ✅ Batch 10, Chunk 7/10: Sent 100 items to SQS. MessageId: 123af3cb-4c73-4f13-ba5c-1f1d1d441c93
+2025-03-21 12:54:23,874 - INFO - ✅ Batch 10, Chunk 8/10: Sent 100 items to SQS. MessageId: e5da5556-c502-41c8-a6a3-5cf419fe5cd3
+2025-03-21 12:54:24,095 - INFO - ✅ Batch 10, Chunk 9/10: Sent 100 items to SQS. MessageId: 10f0605c-e372-4aa4-8d1b-23408af0a457
+2025-03-21 12:54:24,317 - INFO - ✅ Batch 10, Chunk 10/10: Sent 100 items to SQS. MessageId: 5f191c86-40e9-4cd5-92b3-596b64df757a
+2025-03-21 12:54:24,318 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:24,318 - INFO - Total items sent: 10000
+2025-03-21 12:54:24,318 - INFO - Failed batches: 0
+2025-03-21 12:54:24,318 - INFO - Processing rate: 268.04 items/second
+2025-03-21 12:54:24,318 - INFO - Elapsed time: 37.31 seconds
+2025-03-21 12:54:24,318 - INFO - Current offset: 10000
+2025-03-21 12:54:24,318 - INFO - ===========================
+
+2025-03-21 12:54:25,464 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=10000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:25,514 - INFO - Fetched 1000 items starting at offset 10000
+2025-03-21 12:54:25,912 - INFO - ✅ Batch 11, Chunk 1/10: Sent 100 items to SQS. MessageId: 2a98aaac-dea1-466f-872e-5b30f6598249
+2025-03-21 12:54:26,167 - INFO - ✅ Batch 11, Chunk 2/10: Sent 100 items to SQS. MessageId: 69afe0ae-d997-4049-a235-0dc23ebb4741
+2025-03-21 12:54:26,387 - INFO - ✅ Batch 11, Chunk 3/10: Sent 100 items to SQS. MessageId: 0ffca4f2-30ff-453d-8d8e-46bb73097891
+2025-03-21 12:54:26,603 - INFO - ✅ Batch 11, Chunk 4/10: Sent 100 items to SQS. MessageId: efbc7ade-2e5a-4459-ab8a-0a6c792277e5
+2025-03-21 12:54:26,822 - INFO - ✅ Batch 11, Chunk 5/10: Sent 100 items to SQS. MessageId: 5abd6ab4-6bce-415d-a5a4-817d48c30bdd
+2025-03-21 12:54:27,041 - INFO - ✅ Batch 11, Chunk 6/10: Sent 100 items to SQS. MessageId: 4a2812dc-c142-40b1-860d-b12b5384dacb
+2025-03-21 12:54:27,260 - INFO - ✅ Batch 11, Chunk 7/10: Sent 100 items to SQS. MessageId: 55613485-9b48-4636-8c05-488ef466ccb5
+2025-03-21 12:54:27,477 - INFO - ✅ Batch 11, Chunk 8/10: Sent 100 items to SQS. MessageId: 4fe9880b-87d7-4fda-9640-6ef63e65a0bd
+2025-03-21 12:54:27,695 - INFO - ✅ Batch 11, Chunk 9/10: Sent 100 items to SQS. MessageId: bacada04-45c0-43e4-998c-ec56deca8995
+2025-03-21 12:54:27,913 - INFO - ✅ Batch 11, Chunk 10/10: Sent 100 items to SQS. MessageId: dfb3b407-ba60-41fd-a678-5e4aadc8779d
+2025-03-21 12:54:27,913 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:27,913 - INFO - Total items sent: 11000
+2025-03-21 12:54:27,914 - INFO - Failed batches: 0
+2025-03-21 12:54:27,914 - INFO - Processing rate: 268.92 items/second
+2025-03-21 12:54:27,914 - INFO - Elapsed time: 40.90 seconds
+2025-03-21 12:54:27,914 - INFO - Current offset: 11000
+2025-03-21 12:54:27,914 - INFO - ===========================
+
+2025-03-21 12:54:29,041 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=11000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:29,084 - INFO - Fetched 1000 items starting at offset 11000
+2025-03-21 12:54:29,481 - INFO - ✅ Batch 12, Chunk 1/10: Sent 100 items to SQS. MessageId: ac430029-3cf8-4e27-9e08-0c5d468d2e0e
+2025-03-21 12:54:29,697 - INFO - ✅ Batch 12, Chunk 2/10: Sent 100 items to SQS. MessageId: 9dad92d5-f6b8-4779-a6f9-89c0744d1c13
+2025-03-21 12:54:29,917 - INFO - ✅ Batch 12, Chunk 3/10: Sent 100 items to SQS. MessageId: 519a5f4a-155e-4542-8912-6a1c5a653125
+2025-03-21 12:54:30,133 - INFO - ✅ Batch 12, Chunk 4/10: Sent 100 items to SQS. MessageId: fefa20e1-9403-464b-9772-1fa915d72008
+2025-03-21 12:54:30,352 - INFO - ✅ Batch 12, Chunk 5/10: Sent 100 items to SQS. MessageId: 17971353-fa40-4a48-9bf5-661eb3a7d023
+2025-03-21 12:54:30,568 - INFO - ✅ Batch 12, Chunk 6/10: Sent 100 items to SQS. MessageId: f6b5fc73-e113-42d1-8592-8f9f57ecd17c
+2025-03-21 12:54:30,843 - INFO - ✅ Batch 12, Chunk 7/10: Sent 100 items to SQS. MessageId: 50c5d96e-e694-425a-8cde-4bad0d505301
+2025-03-21 12:54:31,067 - INFO - ✅ Batch 12, Chunk 8/10: Sent 100 items to SQS. MessageId: 13c194f3-f6da-4850-a088-a1c6633060b8
+2025-03-21 12:54:31,286 - INFO - ✅ Batch 12, Chunk 9/10: Sent 100 items to SQS. MessageId: fa9fddc1-a3cf-4b86-9d5f-b6d9fab3f12f
+2025-03-21 12:54:31,568 - INFO - ✅ Batch 12, Chunk 10/10: Sent 100 items to SQS. MessageId: 0dd71b62-0504-4384-aae7-732485da8517
+2025-03-21 12:54:31,569 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:31,569 - INFO - Total items sent: 12000
+2025-03-21 12:54:31,569 - INFO - Failed batches: 0
+2025-03-21 12:54:31,569 - INFO - Processing rate: 269.31 items/second
+2025-03-21 12:54:31,569 - INFO - Elapsed time: 44.56 seconds
+2025-03-21 12:54:31,569 - INFO - Current offset: 12000
+2025-03-21 12:54:31,569 - INFO - ===========================
+
+2025-03-21 12:54:32,725 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=12000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:33,002 - INFO - Fetched 1000 items starting at offset 12000
+2025-03-21 12:54:33,401 - INFO - ✅ Batch 13, Chunk 1/10: Sent 100 items to SQS. MessageId: 978d6ebf-c2c6-4aa5-881e-a13303c65a13
+2025-03-21 12:54:33,618 - INFO - ✅ Batch 13, Chunk 2/10: Sent 100 items to SQS. MessageId: 4388e6f7-cd90-4e15-82bd-c0464232e261
+2025-03-21 12:54:33,837 - INFO - ✅ Batch 13, Chunk 3/10: Sent 100 items to SQS. MessageId: 7d82aeb6-c889-4091-810b-bff630c9d110
+2025-03-21 12:54:34,113 - INFO - ✅ Batch 13, Chunk 4/10: Sent 100 items to SQS. MessageId: bf027c42-5e21-438f-ad3d-6f20e2f6cec5
+2025-03-21 12:54:34,331 - INFO - ✅ Batch 13, Chunk 5/10: Sent 100 items to SQS. MessageId: e957501e-2b4e-4497-b46f-1556260bace5
+2025-03-21 12:54:34,550 - INFO - ✅ Batch 13, Chunk 6/10: Sent 100 items to SQS. MessageId: 2e738356-92c5-4a1f-aeac-e6f3a7e738c0
+2025-03-21 12:54:34,766 - INFO - ✅ Batch 13, Chunk 7/10: Sent 100 items to SQS. MessageId: 3c3d9d71-6498-4516-9657-09dba5b9a4f2
+2025-03-21 12:54:35,035 - INFO - ✅ Batch 13, Chunk 8/10: Sent 100 items to SQS. MessageId: fd7f1b0b-87c5-4eb7-b6e0-5d3acb9a8a45
+2025-03-21 12:54:35,253 - INFO - ✅ Batch 13, Chunk 9/10: Sent 100 items to SQS. MessageId: 8aa4d0d0-cf28-4639-852e-fa660ad628ee
+2025-03-21 12:54:35,469 - INFO - ✅ Batch 13, Chunk 10/10: Sent 100 items to SQS. MessageId: ab8bbd58-046e-49a9-997c-0cfa5a7a8687
+2025-03-21 12:54:35,469 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:35,469 - INFO - Total items sent: 13000
+2025-03-21 12:54:35,469 - INFO - Failed batches: 0
+2025-03-21 12:54:35,469 - INFO - Processing rate: 268.27 items/second
+2025-03-21 12:54:35,469 - INFO - Elapsed time: 48.46 seconds
+2025-03-21 12:54:35,469 - INFO - Current offset: 13000
+2025-03-21 12:54:35,469 - INFO - ===========================
+
+2025-03-21 12:54:36,622 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=13000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:36,664 - INFO - Fetched 1000 items starting at offset 13000
+2025-03-21 12:54:37,059 - INFO - ✅ Batch 14, Chunk 1/10: Sent 100 items to SQS. MessageId: b76285f2-795f-4016-8efc-ff13ed3c17ae
+2025-03-21 12:54:37,277 - INFO - ✅ Batch 14, Chunk 2/10: Sent 100 items to SQS. MessageId: c11bc644-e3b0-42ab-a752-10fe603e2b5f
+2025-03-21 12:54:37,508 - INFO - ✅ Batch 14, Chunk 3/10: Sent 100 items to SQS. MessageId: 6036255d-9bfb-4886-b2d3-214ef8fa5f19
+2025-03-21 12:54:37,726 - INFO - ✅ Batch 14, Chunk 4/10: Sent 100 items to SQS. MessageId: 205da79d-eed0-4017-9dc3-6f58d33e50bf
+2025-03-21 12:54:37,945 - INFO - ✅ Batch 14, Chunk 5/10: Sent 100 items to SQS. MessageId: e795170d-0fc6-48d3-99ae-b9d619f89c9b
+2025-03-21 12:54:38,165 - INFO - ✅ Batch 14, Chunk 6/10: Sent 100 items to SQS. MessageId: deec2bd5-54c0-4270-a43e-14099bbb24da
+2025-03-21 12:54:38,410 - INFO - ✅ Batch 14, Chunk 7/10: Sent 100 items to SQS. MessageId: 47b2ec25-79e7-4615-826d-002fd5880561
+2025-03-21 12:54:38,630 - INFO - ✅ Batch 14, Chunk 8/10: Sent 100 items to SQS. MessageId: 77a8b220-41b7-40c8-b4f0-7d28b65c7d25
+2025-03-21 12:54:38,846 - INFO - ✅ Batch 14, Chunk 9/10: Sent 100 items to SQS. MessageId: 7c5238e5-8b52-4a33-bb70-49146b87e6cb
+2025-03-21 12:54:39,068 - INFO - ✅ Batch 14, Chunk 10/10: Sent 100 items to SQS. MessageId: fa535a06-fcff-48db-b5d8-da3f6d1c6b10
+2025-03-21 12:54:39,068 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:39,069 - INFO - Total items sent: 14000
+2025-03-21 12:54:39,069 - INFO - Failed batches: 0
+2025-03-21 12:54:39,069 - INFO - Processing rate: 268.93 items/second
+2025-03-21 12:54:39,069 - INFO - Elapsed time: 52.06 seconds
+2025-03-21 12:54:39,069 - INFO - Current offset: 14000
+2025-03-21 12:54:39,069 - INFO - ===========================
+
+2025-03-21 12:54:40,198 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=14000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:40,237 - INFO - Fetched 1000 items starting at offset 14000
+2025-03-21 12:54:40,640 - INFO - ✅ Batch 15, Chunk 1/10: Sent 100 items to SQS. MessageId: fba74cc0-2e53-40ed-8807-eec10b24d72d
+2025-03-21 12:54:40,860 - INFO - ✅ Batch 15, Chunk 2/10: Sent 100 items to SQS. MessageId: 0407ce1e-02ec-4d8e-905c-5fc22c6217e4
+2025-03-21 12:54:41,079 - INFO - ✅ Batch 15, Chunk 3/10: Sent 100 items to SQS. MessageId: d5400417-e6fd-4167-adb4-a47766078b26
+2025-03-21 12:54:41,298 - INFO - ✅ Batch 15, Chunk 4/10: Sent 100 items to SQS. MessageId: 7e052d6f-02c9-45cc-ab31-915a5ff20b4c
+2025-03-21 12:54:41,517 - INFO - ✅ Batch 15, Chunk 5/10: Sent 100 items to SQS. MessageId: e7ad8852-ceb5-4edc-9d81-5ea9195c33a1
+2025-03-21 12:54:41,734 - INFO - ✅ Batch 15, Chunk 6/10: Sent 100 items to SQS. MessageId: c18d7843-5bcb-4e53-91f7-552f80fa2ac3
+2025-03-21 12:54:41,951 - INFO - ✅ Batch 15, Chunk 7/10: Sent 100 items to SQS. MessageId: 7fba1d30-34e4-4fa1-bed9-210675a47fde
+2025-03-21 12:54:42,168 - INFO - ✅ Batch 15, Chunk 8/10: Sent 100 items to SQS. MessageId: c2cd19f1-7707-4ec0-848d-de0002955195
+2025-03-21 12:54:42,399 - INFO - ✅ Batch 15, Chunk 9/10: Sent 100 items to SQS. MessageId: d4ad62b8-5f91-44c8-a233-91d2fa237951
+2025-03-21 12:54:42,622 - INFO - ✅ Batch 15, Chunk 10/10: Sent 100 items to SQS. MessageId: 1e34ee26-748d-4b99-b473-8d98cd350446
+2025-03-21 12:54:42,622 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:42,622 - INFO - Total items sent: 15000
+2025-03-21 12:54:42,622 - INFO - Failed batches: 0
+2025-03-21 12:54:42,622 - INFO - Processing rate: 269.72 items/second
+2025-03-21 12:54:42,622 - INFO - Elapsed time: 55.61 seconds
+2025-03-21 12:54:42,622 - INFO - Current offset: 15000
+2025-03-21 12:54:42,622 - INFO - ===========================
+
+2025-03-21 12:54:43,743 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=15000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:44,013 - INFO - Fetched 1000 items starting at offset 15000
+2025-03-21 12:54:44,414 - INFO - ✅ Batch 16, Chunk 1/10: Sent 100 items to SQS. MessageId: 692f1a69-0af5-4b48-bfcf-4b87642041f0
+2025-03-21 12:54:44,632 - INFO - ✅ Batch 16, Chunk 2/10: Sent 100 items to SQS. MessageId: 9316c8d4-77c9-4b04-b45a-fe0631a95a3b
+2025-03-21 12:54:44,850 - INFO - ✅ Batch 16, Chunk 3/10: Sent 100 items to SQS. MessageId: 9200c13e-f9ae-4723-98fc-ca9e338e4b6e
+2025-03-21 12:54:45,068 - INFO - ✅ Batch 16, Chunk 4/10: Sent 100 items to SQS. MessageId: b6bfd98a-00d1-48ba-b764-8bc81be9b0d2
+2025-03-21 12:54:45,286 - INFO - ✅ Batch 16, Chunk 5/10: Sent 100 items to SQS. MessageId: 295894dd-0a03-4acb-b38d-b6f9cada807c
+2025-03-21 12:54:45,504 - INFO - ✅ Batch 16, Chunk 6/10: Sent 100 items to SQS. MessageId: 3a290497-3c78-4609-8163-68b193ce6fa3
+2025-03-21 12:54:45,725 - INFO - ✅ Batch 16, Chunk 7/10: Sent 100 items to SQS. MessageId: 82ee393b-062d-4cb1-9e5b-ca1cd8d227ca
+2025-03-21 12:54:45,944 - INFO - ✅ Batch 16, Chunk 8/10: Sent 100 items to SQS. MessageId: ada5ffbb-850d-4943-bd01-64101ffb3a4f
+2025-03-21 12:54:46,162 - INFO - ✅ Batch 16, Chunk 9/10: Sent 100 items to SQS. MessageId: 4f14ddee-fe46-415b-9895-d985ed61a95b
+2025-03-21 12:54:46,385 - INFO - ✅ Batch 16, Chunk 10/10: Sent 100 items to SQS. MessageId: 432d32fb-4292-4a12-adba-17946abc463f
+2025-03-21 12:54:46,386 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:46,386 - INFO - Total items sent: 16000
+2025-03-21 12:54:46,386 - INFO - Failed batches: 0
+2025-03-21 12:54:46,386 - INFO - Processing rate: 269.47 items/second
+2025-03-21 12:54:46,386 - INFO - Elapsed time: 59.38 seconds
+2025-03-21 12:54:46,386 - INFO - Current offset: 16000
+2025-03-21 12:54:46,386 - INFO - ===========================
+
+2025-03-21 12:54:47,533 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=16000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:47,575 - INFO - Fetched 1000 items starting at offset 16000
+2025-03-21 12:54:48,435 - INFO - ✅ Batch 17, Chunk 1/10: Sent 100 items to SQS. MessageId: e477c716-c76d-4856-a34a-9c37f9f70fe1
+2025-03-21 12:54:48,749 - INFO - ✅ Batch 17, Chunk 2/10: Sent 100 items to SQS. MessageId: 668e6e36-8449-4ff4-aa37-f7116e244311
+2025-03-21 12:54:48,967 - INFO - ✅ Batch 17, Chunk 3/10: Sent 100 items to SQS. MessageId: 2e8599f2-90f5-4e2e-b903-05abd15e0816
+2025-03-21 12:54:49,189 - INFO - ✅ Batch 17, Chunk 4/10: Sent 100 items to SQS. MessageId: 5f20e2d4-ed1a-47b5-aac6-c9b061a816b8
+2025-03-21 12:54:49,405 - INFO - ✅ Batch 17, Chunk 5/10: Sent 100 items to SQS. MessageId: 7c9a9946-9a04-49a9-aaa6-84961f083673
+2025-03-21 12:54:49,625 - INFO - ✅ Batch 17, Chunk 6/10: Sent 100 items to SQS. MessageId: 3239365d-2407-43ad-94ed-243b353f06e7
+2025-03-21 12:54:49,845 - INFO - ✅ Batch 17, Chunk 7/10: Sent 100 items to SQS. MessageId: f075fbda-5364-412e-96e9-ee0a965865e6
+2025-03-21 12:54:50,064 - INFO - ✅ Batch 17, Chunk 8/10: Sent 100 items to SQS. MessageId: 9a5f31a3-2c44-49a2-a07d-1b57b300b20d
+2025-03-21 12:54:50,281 - INFO - ✅ Batch 17, Chunk 9/10: Sent 100 items to SQS. MessageId: fe433aa4-e193-4d06-85ff-0d26ae9213d1
+2025-03-21 12:54:50,500 - INFO - ✅ Batch 17, Chunk 10/10: Sent 100 items to SQS. MessageId: 65f242e8-18b4-4cdb-82b3-8305f57daf5b
+2025-03-21 12:54:50,501 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:50,501 - INFO - Total items sent: 17000
+2025-03-21 12:54:50,501 - INFO - Failed batches: 0
+2025-03-21 12:54:50,501 - INFO - Processing rate: 267.75 items/second
+2025-03-21 12:54:50,501 - INFO - Elapsed time: 63.49 seconds
+2025-03-21 12:54:50,501 - INFO - Current offset: 17000
+2025-03-21 12:54:50,501 - INFO - ===========================
+
+2025-03-21 12:54:51,636 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=17000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:51,685 - INFO - Fetched 1000 items starting at offset 17000
+2025-03-21 12:54:52,081 - INFO - ✅ Batch 18, Chunk 1/10: Sent 100 items to SQS. MessageId: 516c52af-a750-44bc-8430-6fcabad5fe1b
+2025-03-21 12:54:52,298 - INFO - ✅ Batch 18, Chunk 2/10: Sent 100 items to SQS. MessageId: 6f53177a-c82d-4227-8e91-058dd679ff38
+2025-03-21 12:54:52,513 - INFO - ✅ Batch 18, Chunk 3/10: Sent 100 items to SQS. MessageId: 8ac5dccc-3978-4a09-9063-3361f87bc61d
+2025-03-21 12:54:52,743 - INFO - ✅ Batch 18, Chunk 4/10: Sent 100 items to SQS. MessageId: b0d6bbbb-5e8c-4638-b426-e7001106e4de
+2025-03-21 12:54:52,959 - INFO - ✅ Batch 18, Chunk 5/10: Sent 100 items to SQS. MessageId: 645e15af-ec94-4f7b-afa0-4ed72721dc22
+2025-03-21 12:54:53,176 - INFO - ✅ Batch 18, Chunk 6/10: Sent 100 items to SQS. MessageId: 8ce8db2d-1678-4a51-8b03-4ee90154be88
+2025-03-21 12:54:53,392 - INFO - ✅ Batch 18, Chunk 7/10: Sent 100 items to SQS. MessageId: 80e21d3c-8114-4fd0-b6a7-c06e13ea230b
+2025-03-21 12:54:53,607 - INFO - ✅ Batch 18, Chunk 8/10: Sent 100 items to SQS. MessageId: fc1f6274-3a81-4600-830d-dca844cc1763
+2025-03-21 12:54:53,823 - INFO - ✅ Batch 18, Chunk 9/10: Sent 100 items to SQS. MessageId: 92f02979-d9d6-4c86-86a5-bfa0f49d2a86
+2025-03-21 12:54:54,040 - INFO - ✅ Batch 18, Chunk 10/10: Sent 100 items to SQS. MessageId: e2275a4b-4f80-4ae1-919a-4dc2e290120b
+2025-03-21 12:54:54,040 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:54,040 - INFO - Total items sent: 18000
+2025-03-21 12:54:54,040 - INFO - Failed batches: 0
+2025-03-21 12:54:54,040 - INFO - Processing rate: 268.53 items/second
+2025-03-21 12:54:54,040 - INFO - Elapsed time: 67.03 seconds
+2025-03-21 12:54:54,040 - INFO - Current offset: 18000
+2025-03-21 12:54:54,040 - INFO - ===========================
+
+2025-03-21 12:54:55,165 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=18000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:55,278 - INFO - Fetched 1000 items starting at offset 18000
+2025-03-21 12:54:55,672 - INFO - ✅ Batch 19, Chunk 1/10: Sent 100 items to SQS. MessageId: a2a57ab5-283e-443b-8410-3676f56a16a0
+2025-03-21 12:54:55,889 - INFO - ✅ Batch 19, Chunk 2/10: Sent 100 items to SQS. MessageId: 8daecea1-02aa-4c2e-89ef-be275f0fec19
+2025-03-21 12:54:56,106 - INFO - ✅ Batch 19, Chunk 3/10: Sent 100 items to SQS. MessageId: 4cd9eaa0-3cf4-4bbe-98be-3b5984a8099f
+2025-03-21 12:54:56,321 - INFO - ✅ Batch 19, Chunk 4/10: Sent 100 items to SQS. MessageId: a90cb97e-5fae-481f-92c2-74a33c8dbbc1
+2025-03-21 12:54:56,541 - INFO - ✅ Batch 19, Chunk 5/10: Sent 100 items to SQS. MessageId: ee5f45c7-8b32-468a-b8b3-27e84cc68e54
+2025-03-21 12:54:56,759 - INFO - ✅ Batch 19, Chunk 6/10: Sent 100 items to SQS. MessageId: 4bb307fd-4840-41fe-a257-10fde922fc1d
+2025-03-21 12:54:56,978 - INFO - ✅ Batch 19, Chunk 7/10: Sent 100 items to SQS. MessageId: 089e82de-a4e1-4480-bca0-6d2fec984e94
+2025-03-21 12:54:57,194 - INFO - ✅ Batch 19, Chunk 8/10: Sent 100 items to SQS. MessageId: 47569256-0b51-4b84-9181-045cd4ce2ebf
+2025-03-21 12:54:57,408 - INFO - ✅ Batch 19, Chunk 9/10: Sent 100 items to SQS. MessageId: 5741afb0-a923-45e4-a1f1-91815390e321
+2025-03-21 12:54:57,627 - INFO - ✅ Batch 19, Chunk 10/10: Sent 100 items to SQS. MessageId: c40d8dda-7bac-493e-ae97-e4c84fcb5eea
+2025-03-21 12:54:57,627 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:54:57,627 - INFO - Total items sent: 19000
+2025-03-21 12:54:57,627 - INFO - Failed batches: 0
+2025-03-21 12:54:57,627 - INFO - Processing rate: 269.05 items/second
+2025-03-21 12:54:57,627 - INFO - Elapsed time: 70.62 seconds
+2025-03-21 12:54:57,627 - INFO - Current offset: 19000
+2025-03-21 12:54:57,627 - INFO - ===========================
+
+2025-03-21 12:54:58,749 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=19000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:54:58,792 - INFO - Fetched 1000 items starting at offset 19000
+2025-03-21 12:54:59,189 - INFO - ✅ Batch 20, Chunk 1/10: Sent 100 items to SQS. MessageId: 468ae5fc-b848-490e-872c-f1ff79f3881d
+2025-03-21 12:54:59,406 - INFO - ✅ Batch 20, Chunk 2/10: Sent 100 items to SQS. MessageId: b91d3d79-da36-4a49-bbac-efdcaddd932f
+2025-03-21 12:54:59,628 - INFO - ✅ Batch 20, Chunk 3/10: Sent 100 items to SQS. MessageId: 5c8cb50e-3e7f-4db4-9f8e-f28abd5f5dfc
+2025-03-21 12:54:59,847 - INFO - ✅ Batch 20, Chunk 4/10: Sent 100 items to SQS. MessageId: 49357181-3285-4baa-9a91-b4906e8c0742
+2025-03-21 12:55:00,069 - INFO - ✅ Batch 20, Chunk 5/10: Sent 100 items to SQS. MessageId: 27d68aff-c5c3-4c22-8964-6dc920c0fad9
+2025-03-21 12:55:00,285 - INFO - ✅ Batch 20, Chunk 6/10: Sent 100 items to SQS. MessageId: 4bf4a01f-de62-44ff-a239-51354808039c
+2025-03-21 12:55:00,501 - INFO - ✅ Batch 20, Chunk 7/10: Sent 100 items to SQS. MessageId: 470fe5d2-4093-4e86-988b-c447611ce499
+2025-03-21 12:55:00,720 - INFO - ✅ Batch 20, Chunk 8/10: Sent 100 items to SQS. MessageId: 219f9ec1-f9db-46ba-8d99-5d8991a76a54
+2025-03-21 12:55:00,940 - INFO - ✅ Batch 20, Chunk 9/10: Sent 100 items to SQS. MessageId: 7caaa342-b271-457b-bd71-8e8ded9b9e30
+2025-03-21 12:55:01,156 - INFO - ✅ Batch 20, Chunk 10/10: Sent 100 items to SQS. MessageId: e3f104cb-0a27-4840-a59a-4ff25a2190e3
+2025-03-21 12:55:01,156 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:01,156 - INFO - Total items sent: 20000
+2025-03-21 12:55:01,156 - INFO - Failed batches: 0
+2025-03-21 12:55:01,156 - INFO - Processing rate: 269.74 items/second
+2025-03-21 12:55:01,157 - INFO - Elapsed time: 74.15 seconds
+2025-03-21 12:55:01,157 - INFO - Current offset: 20000
+2025-03-21 12:55:01,157 - INFO - ===========================
+
+2025-03-21 12:55:02,272 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=20000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:02,313 - INFO - Fetched 1000 items starting at offset 20000
+2025-03-21 12:55:02,710 - INFO - ✅ Batch 21, Chunk 1/10: Sent 100 items to SQS. MessageId: bd4bc6d0-59a2-48ec-a3fb-ea6d4913cb96
+2025-03-21 12:55:02,927 - INFO - ✅ Batch 21, Chunk 2/10: Sent 100 items to SQS. MessageId: eb1bf88c-813f-4775-aa4a-5010fefd9fd7
+2025-03-21 12:55:03,172 - INFO - ✅ Batch 21, Chunk 3/10: Sent 100 items to SQS. MessageId: 0e562c89-2c63-4185-9e3b-7c7ac0319f7d
+2025-03-21 12:55:03,388 - INFO - ✅ Batch 21, Chunk 4/10: Sent 100 items to SQS. MessageId: 9450944d-c142-459c-ab16-8ea0169091f1
+2025-03-21 12:55:03,611 - INFO - ✅ Batch 21, Chunk 5/10: Sent 100 items to SQS. MessageId: 76cf914e-d493-410b-b639-598df9bf9a29
+2025-03-21 12:55:03,830 - INFO - ✅ Batch 21, Chunk 6/10: Sent 100 items to SQS. MessageId: 2479cd46-ea5b-45fd-a45e-b749af92bba5
+2025-03-21 12:55:04,051 - INFO - ✅ Batch 21, Chunk 7/10: Sent 100 items to SQS. MessageId: f286176b-2bd4-4472-b44f-44387a9b14a9
+2025-03-21 12:55:04,282 - INFO - ✅ Batch 21, Chunk 8/10: Sent 100 items to SQS. MessageId: 63a9d1f8-b996-488b-8196-ceba16e2cd74
+2025-03-21 12:55:04,500 - INFO - ✅ Batch 21, Chunk 9/10: Sent 100 items to SQS. MessageId: d6e370ab-aa70-4576-aae6-9cd47baf4263
+2025-03-21 12:55:04,718 - INFO - ✅ Batch 21, Chunk 10/10: Sent 100 items to SQS. MessageId: ff90a75c-bcc8-40f5-a49a-0a9a5ff2ea21
+2025-03-21 12:55:04,718 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:04,718 - INFO - Total items sent: 21000
+2025-03-21 12:55:04,718 - INFO - Failed batches: 0
+2025-03-21 12:55:04,718 - INFO - Processing rate: 270.24 items/second
+2025-03-21 12:55:04,718 - INFO - Elapsed time: 77.71 seconds
+2025-03-21 12:55:04,718 - INFO - Current offset: 21000
+2025-03-21 12:55:04,719 - INFO - ===========================
+
+2025-03-21 12:55:05,833 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=21000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:05,877 - INFO - Fetched 1000 items starting at offset 21000
+2025-03-21 12:55:06,275 - INFO - ✅ Batch 22, Chunk 1/10: Sent 100 items to SQS. MessageId: 59027c58-006d-4658-9d31-05d04eb4aeb2
+2025-03-21 12:55:06,531 - INFO - ✅ Batch 22, Chunk 2/10: Sent 100 items to SQS. MessageId: ce8c7e26-891e-456a-93f3-202b9799b41a
+2025-03-21 12:55:06,750 - INFO - ✅ Batch 22, Chunk 3/10: Sent 100 items to SQS. MessageId: 21da9874-3ec1-41ac-bc9e-32a52dc44ef9
+2025-03-21 12:55:06,967 - INFO - ✅ Batch 22, Chunk 4/10: Sent 100 items to SQS. MessageId: a691d846-195b-4a59-90b6-832d4098ebbc
+2025-03-21 12:55:07,186 - INFO - ✅ Batch 22, Chunk 5/10: Sent 100 items to SQS. MessageId: 82bab887-8d7b-46f5-99e6-117705bde072
+2025-03-21 12:55:07,404 - INFO - ✅ Batch 22, Chunk 6/10: Sent 100 items to SQS. MessageId: 256d8b21-f2bd-4ccf-a7dc-1cd54a59581a
+2025-03-21 12:55:07,621 - INFO - ✅ Batch 22, Chunk 7/10: Sent 100 items to SQS. MessageId: f80acffa-81e7-49a3-955a-ec7c18a1a0bd
+2025-03-21 12:55:07,844 - INFO - ✅ Batch 22, Chunk 8/10: Sent 100 items to SQS. MessageId: baead9c0-f1b5-4e73-a34b-9e17fc51dec7
+2025-03-21 12:55:08,063 - INFO - ✅ Batch 22, Chunk 9/10: Sent 100 items to SQS. MessageId: 4e470ec6-2c73-484b-9db4-c706ece266b6
+2025-03-21 12:55:08,279 - INFO - ✅ Batch 22, Chunk 10/10: Sent 100 items to SQS. MessageId: ac3eb0d6-8f66-438a-8bc8-60e7642145fc
+2025-03-21 12:55:08,280 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:08,280 - INFO - Total items sent: 22000
+2025-03-21 12:55:08,280 - INFO - Failed batches: 0
+2025-03-21 12:55:08,280 - INFO - Processing rate: 270.70 items/second
+2025-03-21 12:55:08,280 - INFO - Elapsed time: 81.27 seconds
+2025-03-21 12:55:08,280 - INFO - Current offset: 22000
+2025-03-21 12:55:08,280 - INFO - ===========================
+
+2025-03-21 12:55:09,396 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=22000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:09,669 - INFO - Fetched 1000 items starting at offset 22000
+2025-03-21 12:55:10,065 - INFO - ✅ Batch 23, Chunk 1/10: Sent 100 items to SQS. MessageId: c87b4aec-42ab-4ec7-aeb6-d9b0092f5b04
+2025-03-21 12:55:10,283 - INFO - ✅ Batch 23, Chunk 2/10: Sent 100 items to SQS. MessageId: d624a94a-304a-4590-9960-ad04912fe785
+2025-03-21 12:55:10,500 - INFO - ✅ Batch 23, Chunk 3/10: Sent 100 items to SQS. MessageId: 32cd04eb-2c9d-4667-a99a-bfaeddcc40c8
+2025-03-21 12:55:10,715 - INFO - ✅ Batch 23, Chunk 4/10: Sent 100 items to SQS. MessageId: 350933c9-75c3-4133-ab6c-63704f4dd4cd
+2025-03-21 12:55:10,934 - INFO - ✅ Batch 23, Chunk 5/10: Sent 100 items to SQS. MessageId: e5cb1d29-86cb-41d2-a122-6d88497c0b89
+2025-03-21 12:55:11,151 - INFO - ✅ Batch 23, Chunk 6/10: Sent 100 items to SQS. MessageId: f42aed58-f2a8-4128-8044-5b187790616b
+2025-03-21 12:55:11,367 - INFO - ✅ Batch 23, Chunk 7/10: Sent 100 items to SQS. MessageId: 36d9440f-dce4-4825-8253-f4ad3aa4dfc3
+2025-03-21 12:55:11,588 - INFO - ✅ Batch 23, Chunk 8/10: Sent 100 items to SQS. MessageId: 905e2cc9-3fe1-4b8f-992b-6e2a0662f9d1
+2025-03-21 12:55:11,805 - INFO - ✅ Batch 23, Chunk 9/10: Sent 100 items to SQS. MessageId: 41b5f499-fd72-40e5-9b78-31a79b96d983
+2025-03-21 12:55:12,028 - INFO - ✅ Batch 23, Chunk 10/10: Sent 100 items to SQS. MessageId: 4f044cb7-23ba-41d4-b4ac-a3130f5bccb9
+2025-03-21 12:55:12,028 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:12,028 - INFO - Total items sent: 23000
+2025-03-21 12:55:12,028 - INFO - Failed batches: 0
+2025-03-21 12:55:12,028 - INFO - Processing rate: 270.53 items/second
+2025-03-21 12:55:12,028 - INFO - Elapsed time: 85.02 seconds
+2025-03-21 12:55:12,028 - INFO - Current offset: 23000
+2025-03-21 12:55:12,028 - INFO - ===========================
+
+2025-03-21 12:55:13,177 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=23000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:13,222 - INFO - Fetched 1000 items starting at offset 23000
+2025-03-21 12:55:13,619 - INFO - ✅ Batch 24, Chunk 1/10: Sent 100 items to SQS. MessageId: f0d35592-d910-401b-aa65-53a0aa0bf8e0
+2025-03-21 12:55:13,840 - INFO - ✅ Batch 24, Chunk 2/10: Sent 100 items to SQS. MessageId: 278c52ae-5d89-4795-9020-9def3af36438
+2025-03-21 12:55:14,071 - INFO - ✅ Batch 24, Chunk 3/10: Sent 100 items to SQS. MessageId: f0cb3acb-e536-42ef-90f3-c8e1a9364009
+2025-03-21 12:55:14,290 - INFO - ✅ Batch 24, Chunk 4/10: Sent 100 items to SQS. MessageId: b36984df-72c3-46ec-9417-f9b8b337a160
+2025-03-21 12:55:14,542 - INFO - ✅ Batch 24, Chunk 5/10: Sent 100 items to SQS. MessageId: 49cf3181-fcce-45b5-920a-3d1a5965e20b
+2025-03-21 12:55:14,764 - INFO - ✅ Batch 24, Chunk 6/10: Sent 100 items to SQS. MessageId: 2e121719-8e11-416a-b755-e15692ab30e2
+2025-03-21 12:55:14,981 - INFO - ✅ Batch 24, Chunk 7/10: Sent 100 items to SQS. MessageId: 422b2589-6849-4871-80fa-1773e44600a4
+2025-03-21 12:55:15,199 - INFO - ✅ Batch 24, Chunk 8/10: Sent 100 items to SQS. MessageId: 1aadd56d-3781-4f79-81f6-cbf3064d640e
+2025-03-21 12:55:15,459 - INFO - ✅ Batch 24, Chunk 9/10: Sent 100 items to SQS. MessageId: 37f5c622-896f-469d-aab0-1ccd63295978
+2025-03-21 12:55:15,680 - INFO - ✅ Batch 24, Chunk 10/10: Sent 100 items to SQS. MessageId: 0a4108f7-7349-47d0-9dac-f3d50669ba0d
+2025-03-21 12:55:15,680 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:15,680 - INFO - Total items sent: 24000
+2025-03-21 12:55:15,680 - INFO - Failed batches: 0
+2025-03-21 12:55:15,680 - INFO - Processing rate: 270.67 items/second
+2025-03-21 12:55:15,680 - INFO - Elapsed time: 88.67 seconds
+2025-03-21 12:55:15,680 - INFO - Current offset: 24000
+2025-03-21 12:55:15,680 - INFO - ===========================
+
+2025-03-21 12:55:16,823 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=24000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:16,870 - INFO - Fetched 1000 items starting at offset 24000
+2025-03-21 12:55:17,632 - INFO - ✅ Batch 25, Chunk 1/10: Sent 100 items to SQS. MessageId: f4eb6f90-4028-4e3b-a4c8-36977dc03fe2
+2025-03-21 12:55:17,941 - INFO - ✅ Batch 25, Chunk 2/10: Sent 100 items to SQS. MessageId: dc5d8de9-1cf5-481d-ac72-ea714248b7d6
+2025-03-21 12:55:18,156 - INFO - ✅ Batch 25, Chunk 3/10: Sent 100 items to SQS. MessageId: bf5305e2-8e62-4540-bb3f-cfc46759a0df
+2025-03-21 12:55:18,376 - INFO - ✅ Batch 25, Chunk 4/10: Sent 100 items to SQS. MessageId: d593fbbe-7b7f-4a83-bfc0-ed150d4d83c4
+2025-03-21 12:55:18,592 - INFO - ✅ Batch 25, Chunk 5/10: Sent 100 items to SQS. MessageId: 835bf197-7403-49ec-90b4-f12da05db2b3
+2025-03-21 12:55:18,870 - INFO - ✅ Batch 25, Chunk 6/10: Sent 100 items to SQS. MessageId: 62a6d233-b5aa-40c8-8af6-fe3a433df5a9
+2025-03-21 12:55:19,163 - INFO - ✅ Batch 25, Chunk 7/10: Sent 100 items to SQS. MessageId: 516c1904-a773-4ca9-8c40-5cdc1c46c520
+2025-03-21 12:55:19,428 - INFO - ✅ Batch 25, Chunk 8/10: Sent 100 items to SQS. MessageId: 7e41d36b-efb4-4d92-9539-7e99198a68ac
+2025-03-21 12:55:19,647 - INFO - ✅ Batch 25, Chunk 9/10: Sent 100 items to SQS. MessageId: b49076e4-5ed3-46b2-8216-93dc2b429f2b
+2025-03-21 12:55:19,865 - INFO - ✅ Batch 25, Chunk 10/10: Sent 100 items to SQS. MessageId: 625daddf-6c02-484e-b5b2-bced5c08e972
+2025-03-21 12:55:19,865 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:19,865 - INFO - Total items sent: 25000
+2025-03-21 12:55:19,866 - INFO - Failed batches: 0
+2025-03-21 12:55:19,866 - INFO - Processing rate: 269.23 items/second
+2025-03-21 12:55:19,867 - INFO - Elapsed time: 92.86 seconds
+2025-03-21 12:55:19,867 - INFO - Current offset: 25000
+2025-03-21 12:55:19,867 - INFO - ===========================
+
+2025-03-21 12:55:21,056 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=25000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:21,082 - INFO - Fetched 1000 items starting at offset 25000
+2025-03-21 12:55:21,474 - INFO - ✅ Batch 26, Chunk 1/10: Sent 100 items to SQS. MessageId: 2f19b2ed-c90f-4068-9967-ebc77df40064
+2025-03-21 12:55:21,691 - INFO - ✅ Batch 26, Chunk 2/10: Sent 100 items to SQS. MessageId: 85764822-5eca-4735-be69-3e4153f6be1e
+2025-03-21 12:55:21,907 - INFO - ✅ Batch 26, Chunk 3/10: Sent 100 items to SQS. MessageId: 9bd227f2-a722-4301-b8c0-ecff98f197fc
+2025-03-21 12:55:22,126 - INFO - ✅ Batch 26, Chunk 4/10: Sent 100 items to SQS. MessageId: 1dc5ff93-3841-476c-9857-74ce2997842a
+2025-03-21 12:55:22,422 - INFO - ✅ Batch 26, Chunk 5/10: Sent 100 items to SQS. MessageId: bb566991-33d6-45b9-9b9b-5b179e4585f8
+2025-03-21 12:55:22,639 - INFO - ✅ Batch 26, Chunk 6/10: Sent 100 items to SQS. MessageId: a01a14e5-8d31-4c1f-b8f9-8c0edfcaa3c6
+2025-03-21 12:55:22,856 - INFO - ✅ Batch 26, Chunk 7/10: Sent 100 items to SQS. MessageId: 658ffb27-8b41-47f4-a8e5-e6737ef65451
+2025-03-21 12:55:23,072 - INFO - ✅ Batch 26, Chunk 8/10: Sent 100 items to SQS. MessageId: 3f26e503-2579-4e07-b7cf-46e210bad9eb
+2025-03-21 12:55:23,291 - INFO - ✅ Batch 26, Chunk 9/10: Sent 100 items to SQS. MessageId: 28ff234e-5e0f-4209-9142-5b40f26538c8
+2025-03-21 12:55:23,510 - INFO - ✅ Batch 26, Chunk 10/10: Sent 100 items to SQS. MessageId: 05ff30e8-7903-465b-bf89-9afe2ffc17b0
+2025-03-21 12:55:23,510 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:23,510 - INFO - Total items sent: 26000
+2025-03-21 12:55:23,510 - INFO - Failed batches: 0
+2025-03-21 12:55:23,510 - INFO - Processing rate: 269.43 items/second
+2025-03-21 12:55:23,511 - INFO - Elapsed time: 96.50 seconds
+2025-03-21 12:55:23,511 - INFO - Current offset: 26000
+2025-03-21 12:55:23,511 - INFO - ===========================
+
+2025-03-21 12:55:24,638 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=26000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:24,681 - INFO - Fetched 1000 items starting at offset 26000
+2025-03-21 12:55:25,076 - INFO - ✅ Batch 27, Chunk 1/10: Sent 100 items to SQS. MessageId: 282b9242-7f68-49d8-9337-78121fa56fc1
+2025-03-21 12:55:25,294 - INFO - ✅ Batch 27, Chunk 2/10: Sent 100 items to SQS. MessageId: 0c2fc16a-1924-42df-8470-faa123f1d578
+2025-03-21 12:55:25,514 - INFO - ✅ Batch 27, Chunk 3/10: Sent 100 items to SQS. MessageId: ad561dd8-d03c-49a1-bed3-7fc82b714117
+2025-03-21 12:55:25,731 - INFO - ✅ Batch 27, Chunk 4/10: Sent 100 items to SQS. MessageId: a50d8865-cdf0-459d-8d32-a551e4a1f9ed
+2025-03-21 12:55:25,948 - INFO - ✅ Batch 27, Chunk 5/10: Sent 100 items to SQS. MessageId: 8ee1b033-0e2d-4599-a83c-e9a5f6ae35d8
+2025-03-21 12:55:26,169 - INFO - ✅ Batch 27, Chunk 6/10: Sent 100 items to SQS. MessageId: bf216a91-fc37-466a-b570-d35d31c82ae8
+2025-03-21 12:55:26,385 - INFO - ✅ Batch 27, Chunk 7/10: Sent 100 items to SQS. MessageId: 95f57127-62a9-4b59-8fa7-7d1981b5015a
+2025-03-21 12:55:26,602 - INFO - ✅ Batch 27, Chunk 8/10: Sent 100 items to SQS. MessageId: fc207cb5-7e13-44a1-897a-5a36e4c436e3
+2025-03-21 12:55:26,819 - INFO - ✅ Batch 27, Chunk 9/10: Sent 100 items to SQS. MessageId: ad50fa86-9418-45c6-9316-78f6d909433f
+2025-03-21 12:55:27,040 - INFO - ✅ Batch 27, Chunk 10/10: Sent 100 items to SQS. MessageId: 5aa7a1ed-8de8-4668-9ad6-a96f8a70f080
+2025-03-21 12:55:27,040 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:27,040 - INFO - Total items sent: 27000
+2025-03-21 12:55:27,040 - INFO - Failed batches: 0
+2025-03-21 12:55:27,041 - INFO - Processing rate: 269.92 items/second
+2025-03-21 12:55:27,041 - INFO - Elapsed time: 100.03 seconds
+2025-03-21 12:55:27,041 - INFO - Current offset: 27000
+2025-03-21 12:55:27,041 - INFO - ===========================
+
+2025-03-21 12:55:28,162 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=27000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:28,202 - INFO - Fetched 1000 items starting at offset 27000
+2025-03-21 12:55:28,598 - INFO - ✅ Batch 28, Chunk 1/10: Sent 100 items to SQS. MessageId: aa8e5109-817e-470f-b5ee-fa777aec85a0
+2025-03-21 12:55:28,816 - INFO - ✅ Batch 28, Chunk 2/10: Sent 100 items to SQS. MessageId: 3eeedc3f-71dd-4097-adc7-c87c94b3add6
+2025-03-21 12:55:29,036 - INFO - ✅ Batch 28, Chunk 3/10: Sent 100 items to SQS. MessageId: c378290d-e307-40c3-85bd-c2e1513f0586
+2025-03-21 12:55:29,255 - INFO - ✅ Batch 28, Chunk 4/10: Sent 100 items to SQS. MessageId: 9b020bc9-f9ab-4e1c-8c5f-4f8f49250dd4
+2025-03-21 12:55:29,472 - INFO - ✅ Batch 28, Chunk 5/10: Sent 100 items to SQS. MessageId: e4a93408-5128-4ce3-8d29-ff8f51585e82
+2025-03-21 12:55:29,688 - INFO - ✅ Batch 28, Chunk 6/10: Sent 100 items to SQS. MessageId: 097e57b6-cc08-4515-8cf4-220e68f9f95f
+2025-03-21 12:55:29,904 - INFO - ✅ Batch 28, Chunk 7/10: Sent 100 items to SQS. MessageId: c5888440-16ab-420b-b759-6d287060e0b8
+2025-03-21 12:55:30,127 - INFO - ✅ Batch 28, Chunk 8/10: Sent 100 items to SQS. MessageId: d8ebb78d-81e1-4d10-9a18-3aa5a4573ca5
+2025-03-21 12:55:30,345 - INFO - ✅ Batch 28, Chunk 9/10: Sent 100 items to SQS. MessageId: cffffd67-94eb-4497-982c-fa6ec499265f
+2025-03-21 12:55:30,562 - INFO - ✅ Batch 28, Chunk 10/10: Sent 100 items to SQS. MessageId: 224545f9-9b07-4bc3-9376-fd261716e6ec
+2025-03-21 12:55:30,562 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:30,562 - INFO - Total items sent: 28000
+2025-03-21 12:55:30,562 - INFO - Failed batches: 0
+2025-03-21 12:55:30,562 - INFO - Processing rate: 270.39 items/second
+2025-03-21 12:55:30,562 - INFO - Elapsed time: 103.55 seconds
+2025-03-21 12:55:30,562 - INFO - Current offset: 28000
+2025-03-21 12:55:30,562 - INFO - ===========================
+
+2025-03-21 12:55:31,689 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=28000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:31,730 - INFO - Fetched 1000 items starting at offset 28000
+2025-03-21 12:55:32,124 - INFO - ✅ Batch 29, Chunk 1/10: Sent 100 items to SQS. MessageId: bcd10af6-8195-4300-b285-d9f8ba031cfd
+2025-03-21 12:55:32,343 - INFO - ✅ Batch 29, Chunk 2/10: Sent 100 items to SQS. MessageId: eb87e56d-75f3-45a9-8d56-35df1e5e87ff
+2025-03-21 12:55:32,558 - INFO - ✅ Batch 29, Chunk 3/10: Sent 100 items to SQS. MessageId: e58b30c4-af07-4def-a3fa-13698e5a3471
+2025-03-21 12:55:32,777 - INFO - ✅ Batch 29, Chunk 4/10: Sent 100 items to SQS. MessageId: 2017b9d7-1b73-4a62-9d0c-53eda8013f27
+2025-03-21 12:55:32,993 - INFO - ✅ Batch 29, Chunk 5/10: Sent 100 items to SQS. MessageId: 50f75891-5b9b-4495-b528-9cd8d6116f1e
+2025-03-21 12:55:33,213 - INFO - ✅ Batch 29, Chunk 6/10: Sent 100 items to SQS. MessageId: e30c998f-4f37-4983-90cd-144460fa5ab1
+2025-03-21 12:55:33,438 - INFO - ✅ Batch 29, Chunk 7/10: Sent 100 items to SQS. MessageId: 3973a23f-5ddd-4b8b-8a05-89e720312c3a
+2025-03-21 12:55:33,655 - INFO - ✅ Batch 29, Chunk 8/10: Sent 100 items to SQS. MessageId: a4da134b-15bc-4890-98fc-a9f2ce6cbbb6
+2025-03-21 12:55:33,876 - INFO - ✅ Batch 29, Chunk 9/10: Sent 100 items to SQS. MessageId: f2dda077-7d0c-4239-84bf-e350ab9c4d8f
+2025-03-21 12:55:34,094 - INFO - ✅ Batch 29, Chunk 10/10: Sent 100 items to SQS. MessageId: 44b57537-c385-4a0e-b1b7-763c4d807df9
+2025-03-21 12:55:34,094 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:34,094 - INFO - Total items sent: 29000
+2025-03-21 12:55:34,094 - INFO - Failed batches: 0
+2025-03-21 12:55:34,094 - INFO - Processing rate: 270.81 items/second
+2025-03-21 12:55:34,094 - INFO - Elapsed time: 107.08 seconds
+2025-03-21 12:55:34,094 - INFO - Current offset: 29000
+2025-03-21 12:55:34,094 - INFO - ===========================
+
+2025-03-21 12:55:35,251 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=29000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:35,518 - INFO - Fetched 1000 items starting at offset 29000
+2025-03-21 12:55:35,911 - INFO - ✅ Batch 30, Chunk 1/10: Sent 100 items to SQS. MessageId: 598bcabf-7e0b-452d-8ed9-6bc3ddd4a791
+2025-03-21 12:55:36,127 - INFO - ✅ Batch 30, Chunk 2/10: Sent 100 items to SQS. MessageId: 24097e4f-4068-4b5c-8929-1dd3b4308443
+2025-03-21 12:55:36,345 - INFO - ✅ Batch 30, Chunk 3/10: Sent 100 items to SQS. MessageId: a920ea3b-3bd6-4eeb-ad93-9d9f424db3ee
+2025-03-21 12:55:36,563 - INFO - ✅ Batch 30, Chunk 4/10: Sent 100 items to SQS. MessageId: 71cb7bd3-6ec0-4eee-a9c0-aa4e2b016e02
+2025-03-21 12:55:36,839 - INFO - ✅ Batch 30, Chunk 5/10: Sent 100 items to SQS. MessageId: 4be7fb71-d4d2-4c11-8e5c-b2e41638f7b0
+2025-03-21 12:55:37,054 - INFO - ✅ Batch 30, Chunk 6/10: Sent 100 items to SQS. MessageId: 97d3e1dc-4463-4dfa-b377-ddd25804f777
+2025-03-21 12:55:37,274 - INFO - ✅ Batch 30, Chunk 7/10: Sent 100 items to SQS. MessageId: 778151a0-f9f5-493a-a95a-ab8bcc0335d0
+2025-03-21 12:55:37,493 - INFO - ✅ Batch 30, Chunk 8/10: Sent 100 items to SQS. MessageId: 04fcdaf8-7ef8-42d2-a275-fae537d6fec2
+2025-03-21 12:55:37,711 - INFO - ✅ Batch 30, Chunk 9/10: Sent 100 items to SQS. MessageId: f8963899-88e3-462b-b341-6fb0f77df57f
+2025-03-21 12:55:37,930 - INFO - ✅ Batch 30, Chunk 10/10: Sent 100 items to SQS. MessageId: a4217529-08ac-4fde-80ef-18fccf3db977
+2025-03-21 12:55:37,930 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:37,930 - INFO - Total items sent: 30000
+2025-03-21 12:55:37,931 - INFO - Failed batches: 0
+2025-03-21 12:55:37,931 - INFO - Processing rate: 270.46 items/second
+2025-03-21 12:55:37,931 - INFO - Elapsed time: 110.92 seconds
+2025-03-21 12:55:37,931 - INFO - Current offset: 30000
+2025-03-21 12:55:37,931 - INFO - ===========================
+
+2025-03-21 12:55:39,058 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=30000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:39,098 - INFO - Fetched 1000 items starting at offset 30000
+2025-03-21 12:55:39,492 - INFO - ✅ Batch 31, Chunk 1/10: Sent 100 items to SQS. MessageId: f7792b2f-e131-4885-b058-a3db1a13ed30
+2025-03-21 12:55:39,707 - INFO - ✅ Batch 31, Chunk 2/10: Sent 100 items to SQS. MessageId: 46d72f59-9cd4-4767-a9d9-c192c5e46ef5
+2025-03-21 12:55:39,926 - INFO - ✅ Batch 31, Chunk 3/10: Sent 100 items to SQS. MessageId: 9b8874a6-137a-499c-8b89-792d40dc05ee
+2025-03-21 12:55:40,146 - INFO - ✅ Batch 31, Chunk 4/10: Sent 100 items to SQS. MessageId: 5b21c502-c7fe-49cb-94cf-50d71752ffdc
+2025-03-21 12:55:40,365 - INFO - ✅ Batch 31, Chunk 5/10: Sent 100 items to SQS. MessageId: 93fa9c48-bca2-485b-a949-2e153c423b62
+2025-03-21 12:55:40,583 - INFO - ✅ Batch 31, Chunk 6/10: Sent 100 items to SQS. MessageId: 6ed6321f-2f13-45c8-b3f6-983e6109fe9a
+2025-03-21 12:55:40,797 - INFO - ✅ Batch 31, Chunk 7/10: Sent 100 items to SQS. MessageId: e68c3013-f3f4-4256-89cc-145218ea101c
+2025-03-21 12:55:41,019 - INFO - ✅ Batch 31, Chunk 8/10: Sent 100 items to SQS. MessageId: d776b37a-73a7-480e-b0e8-97aee4c04e84
+2025-03-21 12:55:41,237 - INFO - ✅ Batch 31, Chunk 9/10: Sent 100 items to SQS. MessageId: 65bb38ad-f10c-4360-86c0-cabe7c31bd94
+2025-03-21 12:55:41,455 - INFO - ✅ Batch 31, Chunk 10/10: Sent 100 items to SQS. MessageId: 0b36698a-84af-4742-adbe-814e5ee17c6b
+2025-03-21 12:55:41,456 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:41,456 - INFO - Total items sent: 31000
+2025-03-21 12:55:41,456 - INFO - Failed batches: 0
+2025-03-21 12:55:41,456 - INFO - Processing rate: 270.87 items/second
+2025-03-21 12:55:41,456 - INFO - Elapsed time: 114.45 seconds
+2025-03-21 12:55:41,456 - INFO - Current offset: 31000
+2025-03-21 12:55:41,456 - INFO - ===========================
+
+2025-03-21 12:55:42,596 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=31000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:42,641 - INFO - Fetched 1000 items starting at offset 31000
+2025-03-21 12:55:43,034 - INFO - ✅ Batch 32, Chunk 1/10: Sent 100 items to SQS. MessageId: e8801e20-9218-4812-a62d-2931a7291c4f
+2025-03-21 12:55:43,253 - INFO - ✅ Batch 32, Chunk 2/10: Sent 100 items to SQS. MessageId: 2100eae7-4c55-45e8-aa91-716d6ce24f8e
+2025-03-21 12:55:43,470 - INFO - ✅ Batch 32, Chunk 3/10: Sent 100 items to SQS. MessageId: a95a26fc-d9bb-4f2a-b777-d4b8be162fa5
+2025-03-21 12:55:43,688 - INFO - ✅ Batch 32, Chunk 4/10: Sent 100 items to SQS. MessageId: bbf398c5-0121-4864-8f6f-3ea92d2c76d6
+2025-03-21 12:55:43,907 - INFO - ✅ Batch 32, Chunk 5/10: Sent 100 items to SQS. MessageId: 350994d2-80fd-499c-a7dc-8943258b27c1
+2025-03-21 12:55:44,125 - INFO - ✅ Batch 32, Chunk 6/10: Sent 100 items to SQS. MessageId: 00a24139-bab2-4a10-9af4-04b1afa4f1eb
+2025-03-21 12:55:44,344 - INFO - ✅ Batch 32, Chunk 7/10: Sent 100 items to SQS. MessageId: 30757443-13a9-4b6b-a216-b42aae54954f
+2025-03-21 12:55:44,621 - INFO - ✅ Batch 32, Chunk 8/10: Sent 100 items to SQS. MessageId: e3159e08-6420-4f6b-8a40-19614fb999e7
+2025-03-21 12:55:44,841 - INFO - ✅ Batch 32, Chunk 9/10: Sent 100 items to SQS. MessageId: 8e18cff5-df26-4565-93b9-4fb9ee5f1a1f
+2025-03-21 12:55:45,068 - INFO - ✅ Batch 32, Chunk 10/10: Sent 100 items to SQS. MessageId: a3fdeb41-e0fc-4c00-865e-f7d4992e4ed2
+2025-03-21 12:55:45,068 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:45,068 - INFO - Total items sent: 32000
+2025-03-21 12:55:45,069 - INFO - Failed batches: 0
+2025-03-21 12:55:45,069 - INFO - Processing rate: 271.05 items/second
+2025-03-21 12:55:45,069 - INFO - Elapsed time: 118.06 seconds
+2025-03-21 12:55:45,069 - INFO - Current offset: 32000
+2025-03-21 12:55:45,069 - INFO - ===========================
+
+2025-03-21 12:55:46,201 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=32000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:46,462 - INFO - Fetched 1000 items starting at offset 32000
+2025-03-21 12:55:47,250 - INFO - ✅ Batch 33, Chunk 1/10: Sent 100 items to SQS. MessageId: 4cdc973d-5ea8-4282-b149-340445eda4bc
+2025-03-21 12:55:47,563 - INFO - ✅ Batch 33, Chunk 2/10: Sent 100 items to SQS. MessageId: 861fb77a-5009-4871-b2b1-4c9473cdb182
+2025-03-21 12:55:47,781 - INFO - ✅ Batch 33, Chunk 3/10: Sent 100 items to SQS. MessageId: 68a83534-478a-4a3f-bcab-952e2c55f252
+2025-03-21 12:55:47,999 - INFO - ✅ Batch 33, Chunk 4/10: Sent 100 items to SQS. MessageId: 82db570c-c5ff-4ca2-9a4c-be199402c321
+2025-03-21 12:55:48,217 - INFO - ✅ Batch 33, Chunk 5/10: Sent 100 items to SQS. MessageId: 0e0758c6-99fc-4782-9b30-13e83c736bec
+2025-03-21 12:55:48,435 - INFO - ✅ Batch 33, Chunk 6/10: Sent 100 items to SQS. MessageId: ff5374dc-92c0-4317-b1f8-83c65467b09b
+2025-03-21 12:55:48,653 - INFO - ✅ Batch 33, Chunk 7/10: Sent 100 items to SQS. MessageId: 66d4d761-868d-4c8f-9473-b5e851b12407
+2025-03-21 12:55:48,871 - INFO - ✅ Batch 33, Chunk 8/10: Sent 100 items to SQS. MessageId: 69d80a6d-d532-4eb7-96d3-6efd6a273930
+2025-03-21 12:55:49,090 - INFO - ✅ Batch 33, Chunk 9/10: Sent 100 items to SQS. MessageId: 6bcbe326-9cec-4258-a2f8-b81057563b3e
+2025-03-21 12:55:49,308 - INFO - ✅ Batch 33, Chunk 10/10: Sent 100 items to SQS. MessageId: ddd597e4-8af6-4fce-a6f9-73647a436166
+2025-03-21 12:55:49,309 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:49,309 - INFO - Total items sent: 33000
+2025-03-21 12:55:49,309 - INFO - Failed batches: 0
+2025-03-21 12:55:49,309 - INFO - Processing rate: 269.83 items/second
+2025-03-21 12:55:49,309 - INFO - Elapsed time: 122.30 seconds
+2025-03-21 12:55:49,309 - INFO - Current offset: 33000
+2025-03-21 12:55:49,309 - INFO - ===========================
+
+2025-03-21 12:55:50,796 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=33000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:50,821 - INFO - Fetched 1000 items starting at offset 33000
+2025-03-21 12:55:51,226 - INFO - ✅ Batch 34, Chunk 1/10: Sent 100 items to SQS. MessageId: 17916d39-b3be-4871-9f00-2d75151bcdff
+2025-03-21 12:55:51,443 - INFO - ✅ Batch 34, Chunk 2/10: Sent 100 items to SQS. MessageId: 978bb472-d84a-4fb4-8b25-f1372928b7cf
+2025-03-21 12:55:51,663 - INFO - ✅ Batch 34, Chunk 3/10: Sent 100 items to SQS. MessageId: 97327878-9c2d-462c-89e4-f84abdd0c152
+2025-03-21 12:55:51,883 - INFO - ✅ Batch 34, Chunk 4/10: Sent 100 items to SQS. MessageId: bff970c5-22c6-45fa-b432-63c2c83a245e
+2025-03-21 12:55:52,113 - INFO - ✅ Batch 34, Chunk 5/10: Sent 100 items to SQS. MessageId: 6bea5b38-4f6b-4ce4-bf71-39841ecbbc00
+2025-03-21 12:55:52,332 - INFO - ✅ Batch 34, Chunk 6/10: Sent 100 items to SQS. MessageId: aaa9f01f-358a-4324-8e4a-f37cf9a01364
+2025-03-21 12:55:52,553 - INFO - ✅ Batch 34, Chunk 7/10: Sent 100 items to SQS. MessageId: bafc7673-dfac-4f44-8589-da28974f9cd5
+2025-03-21 12:55:52,770 - INFO - ✅ Batch 34, Chunk 8/10: Sent 100 items to SQS. MessageId: 344c68de-6ddd-4b68-866f-0fdd239d44c9
+2025-03-21 12:55:54,072 - INFO - ✅ Batch 34, Chunk 9/10: Sent 100 items to SQS. MessageId: 1f6044d6-385a-4ded-88b5-963833aa7801
+2025-03-21 12:55:54,295 - INFO - ✅ Batch 34, Chunk 10/10: Sent 100 items to SQS. MessageId: 587ff1a6-bb29-4220-8b13-4f544ca8d102
+2025-03-21 12:55:54,296 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:54,296 - INFO - Total items sent: 34000
+2025-03-21 12:55:54,296 - INFO - Failed batches: 0
+2025-03-21 12:55:54,296 - INFO - Processing rate: 267.11 items/second
+2025-03-21 12:55:54,296 - INFO - Elapsed time: 127.29 seconds
+2025-03-21 12:55:54,296 - INFO - Current offset: 34000
+2025-03-21 12:55:54,296 - INFO - ===========================
+
+2025-03-21 12:55:55,575 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=34000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:55,619 - INFO - Fetched 1000 items starting at offset 34000
+2025-03-21 12:55:55,736 - INFO - ✅ Batch 35, Chunk 1/10: Sent 100 items to SQS. MessageId: 0d2d64eb-dd72-4ad9-b6a0-e757b5284fbd
+2025-03-21 12:55:55,956 - INFO - ✅ Batch 35, Chunk 2/10: Sent 100 items to SQS. MessageId: 2a934861-a9ba-4ede-a6e8-66904179790e
+2025-03-21 12:55:56,174 - INFO - ✅ Batch 35, Chunk 3/10: Sent 100 items to SQS. MessageId: 05ec4d29-ecdb-48bb-81dc-28f7bd9e3a42
+2025-03-21 12:55:56,392 - INFO - ✅ Batch 35, Chunk 4/10: Sent 100 items to SQS. MessageId: 67261d3a-24a9-47bd-ba7e-bc422c963790
+2025-03-21 12:55:56,617 - INFO - ✅ Batch 35, Chunk 5/10: Sent 100 items to SQS. MessageId: faea7b06-1737-438d-9dc2-9e8e02dd9697
+2025-03-21 12:55:56,839 - INFO - ✅ Batch 35, Chunk 6/10: Sent 100 items to SQS. MessageId: 0c8d8ceb-80ec-405a-a633-dd3145e1bffb
+2025-03-21 12:55:57,059 - INFO - ✅ Batch 35, Chunk 7/10: Sent 100 items to SQS. MessageId: ee625c9f-334d-4a0a-86ca-cee10ee3f12b
+2025-03-21 12:55:57,276 - INFO - ✅ Batch 35, Chunk 8/10: Sent 100 items to SQS. MessageId: c84d155b-07f7-4f73-94fa-7662a670bab3
+2025-03-21 12:55:57,496 - INFO - ✅ Batch 35, Chunk 9/10: Sent 100 items to SQS. MessageId: 23950623-17d9-4769-88c1-76cbf12fe99a
+2025-03-21 12:55:57,713 - INFO - ✅ Batch 35, Chunk 10/10: Sent 100 items to SQS. MessageId: 8916bfc7-9a9f-419e-ba51-c8b7c8f32792
+2025-03-21 12:55:57,713 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:55:57,713 - INFO - Total items sent: 35000
+2025-03-21 12:55:57,713 - INFO - Failed batches: 0
+2025-03-21 12:55:57,713 - INFO - Processing rate: 267.78 items/second
+2025-03-21 12:55:57,713 - INFO - Elapsed time: 130.70 seconds
+2025-03-21 12:55:57,713 - INFO - Current offset: 35000
+2025-03-21 12:55:57,713 - INFO - ===========================
+
+2025-03-21 12:55:58,845 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=35000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:55:59,110 - INFO - Fetched 1000 items starting at offset 35000
+2025-03-21 12:55:59,417 - INFO - ✅ Batch 36, Chunk 1/10: Sent 100 items to SQS. MessageId: 904f7401-84af-4c13-9438-7a0bd5d3f124
+2025-03-21 12:55:59,643 - INFO - ✅ Batch 36, Chunk 2/10: Sent 100 items to SQS. MessageId: 2d0b3409-0d4f-476a-b36f-ff41faf1c0eb
+2025-03-21 12:55:59,865 - INFO - ✅ Batch 36, Chunk 3/10: Sent 100 items to SQS. MessageId: 5165da2f-da97-4131-8b9e-969168b8973f
+2025-03-21 12:56:00,085 - INFO - ✅ Batch 36, Chunk 4/10: Sent 100 items to SQS. MessageId: d18d0e48-cdeb-431a-a67d-483c6e8736d5
+2025-03-21 12:56:00,306 - INFO - ✅ Batch 36, Chunk 5/10: Sent 100 items to SQS. MessageId: 480c6826-cbc2-46b0-97b3-034c2747f778
+2025-03-21 12:56:00,523 - INFO - ✅ Batch 36, Chunk 6/10: Sent 100 items to SQS. MessageId: 12f6b3f4-6e4e-4ece-989c-659171d9f382
+2025-03-21 12:56:00,742 - INFO - ✅ Batch 36, Chunk 7/10: Sent 100 items to SQS. MessageId: 56e4da4f-4b47-4c4d-a8da-f42ac03f601d
+2025-03-21 12:56:00,960 - INFO - ✅ Batch 36, Chunk 8/10: Sent 100 items to SQS. MessageId: 2455c067-3b9a-444d-bd9e-499070430683
+2025-03-21 12:56:01,248 - INFO - ✅ Batch 36, Chunk 9/10: Sent 100 items to SQS. MessageId: 663f2d5f-dde6-45b8-9fcf-a7259c5b90a8
+2025-03-21 12:56:01,468 - INFO - ✅ Batch 36, Chunk 10/10: Sent 100 items to SQS. MessageId: 52636f5c-6068-4925-842f-cf043da23ac7
+2025-03-21 12:56:01,468 - INFO - 
+=== Processing Statistics ===
+2025-03-21 12:56:01,468 - INFO - Total items sent: 36000
+2025-03-21 12:56:01,468 - INFO - Failed batches: 0
+2025-03-21 12:56:01,468 - INFO - Processing rate: 267.74 items/second
+2025-03-21 12:56:01,468 - INFO - Elapsed time: 134.46 seconds
+2025-03-21 12:56:01,468 - INFO - Current offset: 36000
+2025-03-21 12:56:01,468 - INFO - ===========================
+
+2025-03-21 12:56:02,605 - INFO - HTTP Request: GET https://ozdirbfrvzhmryinppmr.supabase.co/rest/v1/insta_content?select=code%2Cvideo_url&is_fetched=eq.False&offset=36000&limit=1000 "HTTP/2 200 OK"
+2025-03-21 12:56:02,656 - INFO - Fetched 1000 items starting at offset 36000
+2025-03-21 12:56:03,052 - INFO - ✅ Batch 37, Chunk 1/10: Sent 100 items to SQS. MessageId: 7df2ddd9-d4ae-4312-a8ef-a773d5f72717
+2025-03-21 12:56:03,271 - INFO - ✅ Batch 37, Chunk 2/10: Sent 100 items to SQS. MessageId: 17f10d29-4812-41a9-8196-6ad355510728
+2025-03-21 12:56:03,488 - INFO - ✅ Batch 37, Chunk 3/10: Sent 100 items to SQS. MessageId: 03ff7af2-dfec-415c-b004-12690bff2f76
+2025-03-21 12:56:03,705 - INFO - ✅ Batch 37, Chunk 4/10: Sent 100 items to SQS. MessageId: 9372ec94-40d0-4a1e-8958-2954dd3d6e82
+2025-03-21 12:56:03,927 - INFO - ✅ Batch 37, Chunk 5/10: Sent 100 items to SQS. MessageId: d6bb0e69-71ec-46ab-9a62-18f6ac56957f
+2025-03-21 12:56:04,145 - INFO - ✅ Batch 37, Chunk 6/10: Sent 100 items to SQS. MessageId: bc2050d6-9eb6-44eb-a004-58307a9be5be
+2025-03-21 12:56:04,364 - INFO - ✅ Batch 37, Chunk 7/10: Sent 100 items to SQS. MessageId: 37cb9a01-7bca-4b66-bea0-cf5f949d139e
+2025-03-21 12:56:04,583 - INFO - ✅ Batch 37, Chunk 8/10: Sent 100 items to SQS. MessageId: 506cd065-b822-4e57-b352-795e5f1c80dc
